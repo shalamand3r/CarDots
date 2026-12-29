@@ -5,8 +5,23 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="CarDotsIconDark.png">
-    <img src="CarDotsIconLight.png" width="280" alt="CarDots icon" style="border-radius: 18px;">
+    <source media="(prefers-color-scheme: dark)" srcset="CarDotsIconDark.webp">
+    <img src="CarDotsIconLight.webp" width="280" alt="CarDots icon" style="border-radius: 18px;">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Screenshots/dots-dark.webp">
+    <img src="Screenshots/dots-light.webp" width="30%" alt="Dots on the Home Screen">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Screenshots/settings-dark.webp">
+    <img src="Screenshots/settings-light.webp" width="30%" alt="Show Vehicle Motion Cues in Settings">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Screenshots/welcome-dark.webp">
+    <img src="Screenshots/welcome-light.webp" width="30%" alt="Vehicle Motion Cues welcome page">
   </picture>
 </p>
 
@@ -24,7 +39,7 @@ Download from **[Releases](https://github.com/shalamand3r/CarDots/releases)** or
 
 - **Exact port from iOS 18:** same motion model, filters, limits, timing, and dot sizing as iOS 18.6.2, not a guess.
 - **Shows up on anything:** dots invert what is behind them, across every app, in landscape, and on the Lock Screen.
-- **Automatic drive detection:** uses iOS's driving detection and CarPlay. (iOS 16 and 17 lack the exact signal iOS 18 uses, so start and stop timing can differ slightly.)
+- **Automatic drive detection:** uses iOS's driving detection. (iOS 16 and 17 lack the exact signal iOS 18 uses, so start and stop timing can differ slightly.)
 - **iOS 18 banner:** shows in the Dynamic Island, or as the system pill on iPhones without one, with an ✕ button to turn it off for the current drive.
 - **Stays out of the way:** touches pass straight through the dots, and they don't appear in screenshots.
 

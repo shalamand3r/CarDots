@@ -1,6 +1,6 @@
 Package: com.shalamand3r.cardots
 Name: CarDots
-Version: 1.0
+Version: 1.0.1
 Architecture: iphoneos-arm64
 Description: Native Vehicle Motion Cues for iOS 16 and 17!
 Maintainer: shalamand3r

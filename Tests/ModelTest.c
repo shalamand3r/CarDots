@@ -1,23 +1,10 @@
 #include "../CarDotsDemo.h"
-#include "../CarDotsPush.h"
 #include <stdio.h>
 
 static int failures;
 static void check(bool ok, const char *what) {
     printf("%s  %s\n", ok ? "ok  " : "FAIL", what);
     failures += !ok;
-}
-
-static bool feelsLikeCar(double push, double wobble, double seconds) {
-    CDPush p = { 0 };
-    for (double t = 0; t < seconds; t += 0.1) {
-        CDSample s = { 0 };
-        s.gz = -1;
-        s.ay = push + wobble * sin(t * 2 * M_PI * 1.8);
-        s.az = wobble * cos(t * 2 * M_PI * 1.8);
-        if (CDPushStep(&p, s, 0.1)) return true;
-    }
-    return false;
 }
 
 int main(void) {
@@ -47,9 +34,5 @@ int main(void) {
     CDDot dots[CDMaxDots];
     CDScreen phone = { 393, 852, false, false }, side = { 852, 393, true, false };
     check(CDLayout(phone, dots) <= CDMaxDots && CDLayout(side, dots) <= CDMaxDots, "the dots fit");
-
-    check(feelsLikeCar(0.12, 0.02, 8), "a long push feels like a car");
-    check(!feelsLikeCar(0, 0.4, 60), "walking doesn't");
-    check(!feelsLikeCar(0.02, 0.05, 60), "a slight push doesn't");
     return failures != 0;
 }
