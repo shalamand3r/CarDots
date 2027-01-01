@@ -41,7 +41,7 @@ static CDSample oriented(CDSample s, int orientation) {
     s.ax = sane(s.ax, 1.5); s.ay = sane(s.ay, 1.5); s.az = sane(s.az, 1.5);
     s.gx = sane(s.gx, 1.5); s.gy = sane(s.gy, 1.5); s.gz = sane(s.gz, 1.5);
     s.rx = sane(s.rx, 10); s.ry = sane(s.ry, 10); s.rz = sane(s.rz, 10);
-    s.pitch = sane(s.pitch, 6.4); s.roll = sane(s.roll, 6.4); s.yaw = sane(s.yaw, 6.4);
+    s.pitch = sane(s.pitch, 6.4); s.roll = sane(s.roll, 6.4);
     CDSample o = s;
     switch (orientation) {
         case 2: // upside down

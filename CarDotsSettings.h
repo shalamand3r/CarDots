@@ -19,3 +19,16 @@ static inline NSString *CarDotsFile(NSString *name) {
     return ROOT_PATH_NS(path);
 #endif
 }
+
+static inline NSDictionary *CarDotsWords(void) { // apples own from ios 18
+    static NSDictionary *words;
+    static dispatch_once_t once;
+    dispatch_once(&once, ^{
+        NSDictionary *all = [NSDictionary dictionaryWithContentsOfFile:CarDotsFile(@"Languages.plist")];
+        NSArray *languages = [@[@"en"] arrayByAddingObjectsFromArray:all.allKeys ?: @[]];
+        words = all[[NSBundle preferredLocalizationsFromArray:languages forPreferences:NSLocale.preferredLanguages].firstObject];
+    });
+    return words;
+}
+
+static inline NSString *CarDotsText(NSString *english) { return CarDotsWords()[english] ?: english; }

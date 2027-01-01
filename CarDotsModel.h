@@ -5,7 +5,7 @@ typedef struct {
     double ax, ay, az; // without gravity
     double gx, gy, gz;
     double rx, ry, rz;
-    double pitch, roll, yaw;
+    double pitch, roll;
 } CDSample;
 
 typedef struct {

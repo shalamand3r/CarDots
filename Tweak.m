@@ -240,7 +240,7 @@ static const UIWindowLevel CarDotsLevel = 10000018; // above everything the lock
     CMAcceleration push = reading.userAcceleration, gravity = reading.gravity;
     CMRotationRate rate = reading.rotationRate;
     CMAttitude *attitude = reading.attitude;
-    [_dots step:(CDSample){ push.x, push.y, push.z, gravity.x, gravity.y, gravity.z, rate.x, rate.y, rate.z, attitude.pitch, attitude.roll, attitude.yaw } at:CACurrentMediaTime()];
+    [_dots step:(CDSample){ push.x, push.y, push.z, gravity.x, gravity.y, gravity.z, rate.x, rate.y, rate.z, attitude.pitch, attitude.roll } at:CACurrentMediaTime()];
 #endif
 }
 

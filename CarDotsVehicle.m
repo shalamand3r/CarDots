@@ -4,7 +4,6 @@
 #import <time.h>
 
 static const char *const CarDotsHints[] = {
-    "com.apple.locationd.motioncues.vehicular.enter", "com.apple.locationd.motioncues.vehicular.exit",
     "com.apple.locationd.vehicular.changed", "com.apple.locationd.vehicular.changed.toVehicular",
     "com.apple.locationd.vehicle.connected", "com.apple.locationd.vehicle.disconnected", "com.apple.locationd.vehicle.exit",
 };

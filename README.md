@@ -1,5 +1,7 @@
 # CarDots 🚗
-### Native Vehicle Motion Cues for iOS 16 and 17!
+### Native Vehicle Motion Cues for iOS 15, 16 and 17!
+
+CarDots brings iOS 18's **Vehicle Motion Cues** to older versions of iOS: dots on your screen that move with the car, to help with motion sickness.
 
 ---
 
@@ -29,7 +31,7 @@
 
 ## Compatibility
 
-Supports **rootless jailbreaks** on iOS 16.0 and later (`arm64` / `arm64e`). Tested on **iOS 17.0 with Dopamine** and the iOS 16.4 / 17.0 simulators.
+Supports **rootless jailbreaks** on iOS 15.0 and later (`arm64` / `arm64e`). Tested on **iOS 17.0 with Dopamine** and the iOS 15.5 / 16.4 / 17.0 simulators.
 
 Download from **[Releases](https://github.com/shalamand3r/CarDots/releases)** or **[Add my Sileo Repo](https://shalamand3r.github.io)**
 
@@ -39,8 +41,9 @@ Download from **[Releases](https://github.com/shalamand3r/CarDots/releases)** or
 
 - **Exact port from iOS 18:** same motion model, filters, limits, timing, and dot sizing as iOS 18.6.2, not a guess.
 - **Shows up on anything:** dots invert what is behind them, across every app, in landscape, and on the Lock Screen.
-- **Automatic drive detection:** uses iOS's driving detection. (iOS 16 and 17 lack the exact signal iOS 18 uses, so start and stop timing can differ slightly.)
+- **Automatic drive detection:** uses iOS's driving detection. (iOS 15, 16 and 17 lack the exact signal iOS 18 uses, so start and stop timing can differ slightly.)
 - **iOS 18 banner:** shows in the Dynamic Island, or as the system pill on iPhones without one, with an ✕ button to turn it off for the current drive.
+- **Your language:** uses iOS 18's own words in all of its languages.
 - **Stays out of the way:** touches pass straight through the dots, and they don't appear in screenshots.
 
 ---

@@ -42,7 +42,7 @@ static NSString *CarDotsDevice(void) { return UIDevice.currentDevice.userInterfa
 - (NSArray *)specifiers {
     if (!_specifiers) {
         PSSpecifier *group = [PSSpecifier emptyGroupSpecifier];
-        [group setProperty:@"When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected." forKey:@"footerText"];
+        [group setProperty:CarDotsText(@"When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.") forKey:@"footerText"];
         NSMutableArray *rows = [NSMutableArray arrayWithObject:group];
         for (CarDotsMode mode = CarDotsOn; mode <= CarDotsOff; mode++) {
             PSSpecifier *row = [PSSpecifier preferenceSpecifierNamed:CarDotsModeName(mode) target:self set:NULL get:NULL detail:nil cell:PSListItemCell edit:nil];
@@ -57,7 +57,7 @@ static NSString *CarDotsDevice(void) { return UIDevice.currentDevice.userInterfa
 
 - (void)viewDidLoad {
     [super viewDidLoad];
-    self.title = @"Show Vehicle Motion Cues";
+    self.title = CarDotsText(@"Show Vehicle Motion Cues");
 }
 
 - (void)tableView:(UITableView *)table willDisplayCell:(UITableViewCell *)cell forRowAtIndexPath:(NSIndexPath *)path {
@@ -88,8 +88,9 @@ static NSString *CarDotsDevice(void) { return UIDevice.currentDevice.userInterfa
 + (void)learnMore { [CarDotsLearnMore show]; }
 
 + (NSArray *)rows {
-    NSString *link = @"Learn more…";
-    NSString *text = [NSString stringWithFormat:@"Dots appear near the edges of your %@ screen. They follow the movement of the vehicle and may help reduce motion sickness. %@", CarDotsDevice(), link];
+    NSString *link = CarDotsText(@"Learn more…");
+    NSString *text = [NSString stringWithFormat:@"Dots appear near the edges of your %@ screen. They follow the movement of the vehicle and may help reduce motion sickness. %%@", CarDotsDevice()];
+    text = [CarDotsText(text) stringByReplacingOccurrencesOfString:@"%@" withString:link];
     PSSpecifier *group = [PSSpecifier emptyGroupSpecifier];
     [group setProperty:@"MotionCuesFooterTextGroup" forKey:@"id"];
     [group setProperty:@"PSFooterHyperlinkView" forKey:@"footerCellClass"];
@@ -97,7 +98,7 @@ static NSString *CarDotsDevice(void) { return UIDevice.currentDevice.userInterfa
     [group setProperty:NSStringFromRange([text rangeOfString:link options:NSBackwardsSearch]) forKey:@"footerHyperlinkRange"];
     [group setProperty:[NSValue valueWithNonretainedObject:self] forKey:@"footerHyperlinkTarget"];
     [group setProperty:NSStringFromSelector(@selector(learnMore)) forKey:@"footerHyperlinkAction"];
-    PSSpecifier *row = [PSSpecifier preferenceSpecifierNamed:@"Show Vehicle Motion Cues" target:self set:NULL get:@selector(value:) detail:CarDotsMotionCuesController.class cell:PSLinkListCell edit:nil];
+    PSSpecifier *row = [PSSpecifier preferenceSpecifierNamed:CarDotsText(@"Show Vehicle Motion Cues") target:self set:NULL get:@selector(value:) detail:CarDotsMotionCuesController.class cell:PSLinkListCell edit:nil];
     [row setProperty:CarDotsRow forKey:@"id"];
     return @[group, row];
 }
