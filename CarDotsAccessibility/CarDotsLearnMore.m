@@ -174,7 +174,7 @@ static const CarDotsClip CarDotsSpeeding = { -2.5, 59, 47, 16, 11.2, 135 };
 }
 
 + (OBWelcomeController *)page:(int)number {
-    NSString *title = @[@"Vehicle Motion Cues", @"When the vehicle turns, dots move side to side.", @"When the vehicle changes speed, dots move forward and backward."][number];
+    NSString *title = CarDotsText(@[@"Vehicle Motion Cues", @"When the vehicle turns, dots move side to side.", @"When the vehicle changes speed, dots move forward and backward."][number]);
     UIImage *icon = number ? nil : [self icon];
     OBWelcomeController *page = [[NSClassFromString(@"OBWelcomeController") alloc] initWithTitle:title detailText:nil icon:icon contentLayout:number ? 1 : 2];
     __weak OBWelcomeController *weakPage = page;
@@ -185,7 +185,13 @@ static const CarDotsClip CarDotsSpeeding = { -2.5, 59, 47, 16, 11.2, 135 };
     if (!number) {
         page.navigationItem.backButtonDisplayMode = UINavigationItemBackButtonDisplayModeGeneric;
         UIImageSymbolConfiguration *look = [UIImageSymbolConfiguration configurationWithPointSize:pad ? 60 : 40 weight:UIImageSymbolWeightMedium scale:UIImageSymbolScaleMedium];
-        [page addBulletedListItemWithTitle:@"May Help Reduce Motion Sickness" description:[NSString stringWithFormat:@"Dots appearing near %@ screen edges move with vehicle motion and may help reduce motion sickness.", pad ? @"iPad" : @"iPhone"] image:[UIImage systemImageNamed:@"water.waves" withConfiguration:look]];
+        UIImage *waves = [UIImage systemImageNamed:@"water.waves" withConfiguration:look];
+        if (!waves) { // not in ios 15
+            UIImage *file = [UIImage imageWithContentsOfFile:CarDotsFile(@"MotionCuesWaves.png")];
+            if (file) waves = [[UIImage imageWithCGImage:file.CGImage scale:pad ? 3 : 4.5 orientation:UIImageOrientationUp] imageWithRenderingMode:UIImageRenderingModeAlwaysTemplate];
+        }
+        NSString *text = [NSString stringWithFormat:@"Dots appearing near %@ screen edges move with vehicle motion and may help reduce motion sickness.", pad ? @"iPad" : @"iPhone"];
+        [page addBulletedListItemWithTitle:CarDotsText(@"May Help Reduce Motion Sickness") description:CarDotsText(text) image:waves];
     } else {
         CarDotsDrive *drive = [[CarDotsDrive alloc] initWithPage:number];
         drive.translatesAutoresizingMaskIntoConstraints = NO;
@@ -202,7 +208,7 @@ static const CarDotsClip CarDotsSpeeding = { -2.5, 59, 47, 16, 11.2, 135 };
     }
 
     OBBoldTrayButton *button = [NSClassFromString(@"OBBoldTrayButton") boldButton];
-    [button setTitle:number == 2 ? @"Done" : @"Continue" forState:UIControlStateNormal];
+    [button setTitle:CarDotsText(number == 2 ? @"Done" : @"Continue") forState:UIControlStateNormal];
     [button addAction:[UIAction actionWithHandler:^(UIAction *action) {
         if (number == 2) [weakPage dismissViewControllerAnimated:YES completion:nil];
         else [weakPage.navigationController pushViewController:[CarDotsLearnMore page:number + 1] animated:YES];

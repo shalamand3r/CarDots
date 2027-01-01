@@ -1,6 +1,6 @@
 export THEOS ?= $(HOME)/theos
 export THEOS_PACKAGE_SCHEME = rootless
-export TARGET = iphone:16.5:16.0
+export TARGET = iphone:16.5:15.0
 export ARCHS = arm64 arm64e
 
 FINALPACKAGE = 1
@@ -10,7 +10,7 @@ include $(THEOS)/makefiles/common.mk
 
 TWEAK_NAME = CarDots CarDotsAccessibility
 
-# In SpringBoard and in Settings.
+# in springboard and settings
 DOTS_FILES = CarDotsView.m CarDotsModel.c
 
 CarDots_FILES = Tweak.m CarDotsVehicle.m CarDotsBanner.m $(DOTS_FILES)
@@ -27,4 +27,4 @@ CarDotsAccessibility_OBJCFLAGS = -fobjc-arc
 include $(THEOS_MAKE_PATH)/tweak.mk
 
 internal-stage::
-	$(ECHO_NOTHING)chmod -R a+rX $(THEOS_STAGING_DIR)$(ECHO_END) # SpringBoard and Settings run as mobile.
+	$(ECHO_NOTHING)chmod -R a+rX $(THEOS_STAGING_DIR)$(ECHO_END) # springboard and settings run as mobile

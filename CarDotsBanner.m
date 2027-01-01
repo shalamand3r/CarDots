@@ -4,7 +4,6 @@
 #import <objc/runtime.h>
 
 static NSString *const CarDotsRequester = @"com.shalamand3r.cardots";
-static NSString *const CarDotsTitle = @"Vehicle Motion Cues";
 typedef NS_ENUM(NSInteger, CarDotsIslandSize) { CarDotsIslandMinimal = 1, CarDotsIslandCompact = 2, CarDotsIslandTall = 3 };
 static const CGFloat CarDotsIslandHeight = 80, CarDotsIslandIcon = 32, CarDotsSymbolPoints = 17;
 
@@ -25,6 +24,7 @@ static const CGFloat CarDotsIslandHeight = 80, CarDotsIslandIcon = 32, CarDotsSy
 - (void)setAutomaticallyInvalidatable:(BOOL)automatic lockingWithKey:(NSString *)key reason:(NSString *)reason;
 - (id)_visualStylingForStyle:(NSInteger)style;
 - (UIVisualEffect *)visualEffect;
+- (void)mt_applyVisualStyling:(id)styling;
 @end
 
 @interface PLPillContentItem : NSObject
@@ -58,6 +58,8 @@ static CGSize CarDotsCamera(void) {
 }
 
 #pragma mark - What's in it
+
+static NSString *CarDotsTitle(void) { return CarDotsWords()[@"Banner title"] ?: CarDotsText(@"Vehicle Motion Cues"); } // shorter in some languages
 
 static UIImage *CarDotsSymbol(CarDotsBannerIcon icon) {
     NSString *name = @[@"MotionCuesCar.png", @"MotionCues.png", @"MotionCuesSlash.png"][icon];
@@ -94,7 +96,7 @@ static UILabel *CarDotsLabel(NSString *text, NSInteger style, UIColor *color) {
 - (instancetype)initWithIcon:(CarDotsBannerIcon)icon on:(BOOL)on turnOff:(void (^)(void))turnOff {
     if (!(self = [super initWithFrame:CGRectZero])) return nil;
     UIImageView *image = CarDotsIconView(icon, on);
-    UIStackView *text = [[UIStackView alloc] initWithArrangedSubviews:@[CarDotsLabel(CarDotsTitle, 1, UIColor.labelColor), CarDotsLabel(on ? @"On" : @"Off", 3, UIColor.secondaryLabelColor)]];
+    UIStackView *text = [[UIStackView alloc] initWithArrangedSubviews:@[CarDotsLabel(CarDotsTitle(), 1, UIColor.labelColor), CarDotsLabel(CarDotsText(on ? @"On" : @"Off"), 3, UIColor.secondaryLabelColor)]];
     text.axis = UILayoutConstraintAxisVertical;
 
     UIButton *button = [UIButton buttonWithType:UIButtonTypeSystem];
@@ -106,7 +108,7 @@ static UILabel *CarDotsLabel(NSString *text, NSInteger style, UIColor *color) {
 #pragma clang diagnostic pop
     button.layer.cornerRadius = 20;
     button.backgroundColor = [UIColor.systemBlueColor colorWithAlphaComponent:0.4];
-    button.accessibilityLabel = @"Turn off";
+    button.accessibilityLabel = CarDotsText(@"Turn off");
 
     for (UIView *view in @[image, text, button]) {
         view.translatesAutoresizingMaskIntoConstraints = NO;
@@ -155,7 +157,7 @@ static UILabel *CarDotsLabel(NSString *text, NSInteger style, UIColor *color) {
     } else {
         _leadingView = CarDotsIconView(icon, on);
         _minimalView = CarDotsIconView(icon, on);
-        UILabel *state = CarDotsLabel(on ? @"On" : @"Off", 4, UIColor.secondaryLabelColor);
+        UILabel *state = CarDotsLabel(CarDotsText(on ? @"On" : @"Off"), 4, UIColor.secondaryLabelColor);
         state.textAlignment = NSTextAlignmentCenter;
         _trailingView = state;
     }
@@ -164,7 +166,7 @@ static UILabel *CarDotsLabel(NSString *text, NSInteger style, UIColor *color) {
 
 - (NSString *)clientIdentifier { return CarDotsRequester; }
 - (NSString *)elementIdentifier { return CarDotsRequester; }
-- (NSString *)elementDescription { return CarDotsTitle; }
+- (NSString *)elementDescription { return CarDotsTitle(); }
 - (id)viewProvider { return self; }
 - (id)element { return self; }
 - (BOOL)hasAlertBehavior { return YES; }
@@ -175,7 +177,7 @@ static UILabel *CarDotsLabel(NSString *text, NSInteger style, UIColor *color) {
     _alertHost = host;
     if (!_content || ![host respondsToSelector:@selector(alertAssertion)]) return;
     id alert = [host alertAssertion];
-    if ([alert respondsToSelector:@selector(setAutomaticallyInvalidatable:lockingWithKey:reason:)]) [alert setAutomaticallyInvalidatable:NO lockingWithKey:CarDotsRequester reason:CarDotsTitle];
+    if ([alert respondsToSelector:@selector(setAutomaticallyInvalidatable:lockingWithKey:reason:)]) [alert setAutomaticallyInvalidatable:NO lockingWithKey:CarDotsRequester reason:CarDotsTitle()];
 }
 
 - (NSInteger)minimumSupportedLayoutMode { return CarDotsIslandMinimal; }
@@ -227,23 +229,31 @@ static UILabel *CarDotsLabel(NSString *text, NSInteger style, UIColor *color) {
 - (instancetype)initWithIcon:(CarDotsBannerIcon)icon on:(BOOL)on turnOff:(void (^)(void))turnOff {
     if (!(self = [super initWithNibName:nil bundle:nil])) return nil;
     _identifier = NSUUID.UUID.UUIDString;
-    UIButton *button;
-    if (turnOff) {
+    UIControl *close;
+    Class focusClose = NSClassFromString(@"_FCUIBannerDeactivateControl"); // the focus banners own on ios 15
+    if (turnOff && focusClose) close = [[focusClose alloc] initWithFrame:CGRectMake(0, 0, 44, 44)];
+    else if (turnOff) { // and how it looks since ios 16
         UIButtonConfiguration *look = UIButtonConfiguration.filledButtonConfiguration;
         look.cornerStyle = UIButtonConfigurationCornerStyleCapsule;
         UIImageSymbolConfiguration *blue = [UIImageSymbolConfiguration configurationWithHierarchicalColor:UIColor.systemBlueColor];
         look.image = [UIImage systemImageNamed:@"xmark" withConfiguration:[[UIImageSymbolConfiguration configurationWithPointSize:12] configurationByApplyingConfiguration:blue]];
-        button = [UIButton buttonWithConfiguration:look primaryAction:[UIAction actionWithHandler:^(UIAction *action) { turnOff(); }]];
-        button.accessibilityLabel = @"Turn off";
+        close = [UIButton buttonWithConfiguration:look primaryAction:nil];
+        [close sizeToFit];
     }
-    _pill = [[NSClassFromString(@"PLPillView") alloc] initWithLeadingAccessoryView:CarDotsIconView(icon, on) trailingAccessoryView:button];
+    [close addAction:[UIAction actionWithHandler:^(UIAction *action) { turnOff(); }] forControlEvents:UIControlEventTouchUpInside];
+    close.accessibilityLabel = CarDotsText(@"Turn off");
+
+    _pill = [[NSClassFromString(@"PLPillView") alloc] initWithLeadingAccessoryView:CarDotsIconView(icon, on) trailingAccessoryView:close];
     Class item = NSClassFromString(@"PLPillContentItem");
-    _pill.centerContentItems = @[[[item alloc] initWithText:CarDotsTitle style:1], [[item alloc] initWithText:on ? @"On" : @"Off" style:2]];
-    id fill = [[_pill visualStylingProviderForCategory:2] _visualStylingForStyle:1]; // the quiet grey of the systems own buttons
-    if (button && fill) {
-        UIButtonConfiguration *look = button.configuration;
+    _pill.centerContentItems = @[[[item alloc] initWithText:CarDotsTitle() style:1], [[item alloc] initWithText:CarDotsText(on ? @"On" : @"Off") style:2]];
+    Ivar material = class_getInstanceVariable(_pill.class, "_materialView"); // ios 15 keeps the styles in there
+    id styles = [_pill visualStylingProviderForCategory:2] ?: (material ? [object_getIvar(_pill, material) visualStylingProviderForCategory:2] : nil);
+    id fill = [styles _visualStylingForStyle:1]; // the quiet grey of the systems own buttons
+    if (fill && focusClose) [close mt_applyVisualStyling:fill];
+    else if (fill && close) {
+        UIButtonConfiguration *look = ((UIButton *)close).configuration;
         look.background.visualEffect = [fill visualEffect];
-        button.configuration = look;
+        ((UIButton *)close).configuration = look;
     }
     return self;
 }
@@ -264,7 +274,7 @@ static UILabel *CarDotsLabel(NSString *text, NSInteger style, UIColor *color) {
 - (NSString *)requesterIdentifier { return CarDotsRequester; }
 - (NSString *)requestIdentifier { return _identifier; }
 - (NSInteger)presentableBehavior { return 1; }
-- (NSString *)presentableDescription { return CarDotsTitle; }
+- (NSString *)presentableDescription { return CarDotsTitle(); }
 - (UIViewController *)viewController { return self; }
 
 @end

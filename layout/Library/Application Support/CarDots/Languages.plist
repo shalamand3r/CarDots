@@ -1,0 +1,1825 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ar</key>
+	<dict>
+		<key>Continue</key>
+		<string>متابعة</string>
+		<key>Done</key>
+		<string>تم</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>تظهر النقاط بالقرب من حواف شاشة iPad. ستتابع النقاط حركة السيارة وقد تساعد على تقليل دوار الحركة. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>تظهر النقاط بالقرب من حواف شاشة iPhone. ستتابع النقاط حركة السيارة وقد تساعد على تقليل دوار الحركة. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>النقاط التي تظهر بالقرب من حواف شاشة iPad تتحرك مع حركة السيارة ويمكن أن تساعد على تقليل دوار الحركة.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>النقاط التي تظهر بالقرب من حواف شاشة iPhone تتحرك مع حركة السيارة ويمكن أن تساعد على تقليل دوار الحركة.</string>
+		<key>Learn more…</key>
+		<string>معرفة المزيد…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>إمكانية المساعدة على تقليل دوار الحركة</string>
+		<key>Off</key>
+		<string>إيقاف</string>
+		<key>On</key>
+		<string>تشغيل</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>إظهار إشارات حركة السيارة</string>
+		<key>Turn off</key>
+		<string>إيقاف</string>
+		<key>Vehicle Motion Cues</key>
+		<string>إشارات حركة السيارة</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>تتحرك النقاط إلى الأمام والخلف عندما تغير السيارة سرعتها.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>تتحرك النقاط من جنب إلى آخر عندما تنعطف السيارة.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>عند التشغيل، ستظهر النقاط حتى توقفها بنفسك. يمكنك تحديد "تلقائي" لإظهار النقاط عند اكتشاف حركة السيارة.</string>
+	</dict>
+	<key>bg</key>
+	<dict>
+		<key>Continue</key>
+		<string>Продължи</string>
+		<key>Done</key>
+		<string>Готово</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>В краищата на екрана на вашия iPad се показват точки. Те следват движението на превозното средство и могат да помогнат за намаляване на гаденето при движение. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>В краищата на екрана на вашия iPhone се показват точки. Те следват движението на превозното средство и могат да помогнат за намаляване на гаденето при движение. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Точките, появяващи се близо до краищата на екрана на iPad, се движат с движението на превозното средство и могат да помогнат за намаляване на гаденето при движение.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Точките, появяващи се близо до краищата на екрана на iPhone, се движат с движението на превозното средство и могат да помогнат за намаляване на гаденето при движение.</string>
+		<key>Learn more…</key>
+		<string>Научете повече…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Може да помогнат за намаляване на гаденето при движение</string>
+		<key>Off</key>
+		<string>Изкл.</string>
+		<key>On</key>
+		<string>Вкл.</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Покажи Сигнали за движение при возене</string>
+		<key>Turn off</key>
+		<string>Изключи</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Сигнали за движение при возене</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Когато превозното средство променя скоростта си, точките се движат напред и назад.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Когато превозното средство завива, точките се движат от едната на другата страна.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Когато е включено, точките за Движение при возене ще се показват, докато не ги изключите. Изберете Автоматично, за да се показват точките, когато се разпознае движение в превозно средство.</string>
+	</dict>
+	<key>bn</key>
+	<dict>
+		<key>Continue</key>
+		<string>চালিয়ে যান</string>
+		<key>Done</key>
+		<string>সম্পন্ন</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>iPad-এর স্ক্রিনের প্রান্তের কাছে কিছু ডট দেখা যাবে। এগুলি গাড়ির গতিবিধি লক্ষ্য রাখে এবং মোশন সিকনেস কমাতে পারে। %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>iPhone-এর স্ক্রিনের প্রান্তের কাছে কিছু ডট দেখা যাবে। এগুলি গাড়ির গতিবিধি লক্ষ্য রাখে এবং মোশন সিকনেস কমাতে পারে। %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPad স্ক্রিনের প্রান্তের কাছে ডট দেখা যায়, যা গাড়ির গতিবিধির সাথে সাথে নড়াচড়া করে এবং এটি মোশন সিকনেস কমাতে সাহায্য করতে পারে।</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPhone স্ক্রিনের প্রান্তের কাছে ডট দেখা যায়, যা গাড়ির গতিবিধির সাথে সাথে নড়াচড়া করে এবং এটি মোশন সিকনেস কমাতে সাহায্য করতে পারে।</string>
+		<key>Learn more…</key>
+		<string>আরও জানুন…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>মোশন সিকনেস কমাতে পারে</string>
+		<key>Off</key>
+		<string>বন্ধ</string>
+		<key>On</key>
+		<string>চালু</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>গাড়ির গতিবিধি সম্পর্কে সংকেত দেখুন</string>
+		<key>Turn off</key>
+		<string>বন্ধ করুন</string>
+		<key>Vehicle Motion Cues</key>
+		<string>গাড়ির গতিবিধি সম্পর্কে সংকেত</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>গাড়ির গতি পরিবর্তন হলে, এই ডট সামনে ও পেছনে নড়াচড়া করে।</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>গাড়ি ঘুরলে, ডটগুলি একপাশ থেকে অন্যপাশে নড়াচড়া করে।</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>চালু করলে, বন্ধ না করা পর্যন্ত ডটগুলি দেখা যাবে। গাড়ি চলতে শুরু করলে তখন ডট দেখানোর জন্য “স্বয়ংক্রিয়” অপশনটি নির্বাচন করুন।</string>
+	</dict>
+	<key>ca</key>
+	<dict>
+		<key>Continue</key>
+		<string>Continua</string>
+		<key>Done</key>
+		<string>Fet</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Els punts es mostren a prop de les vores de la pantalla de l’iPad. Són dinàmics, és a dir, es mouen amb el vehicle, i ajuden a reduir el mareig. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Els punts es mostren a prop de les vores de la pantalla de l’iPhone. Són dinàmics, és a dir, es mouen amb el vehicle, i ajuden a reduir el mareig. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Els punts que es mostren a prop de les vores de la pantalla de l’iPad es mouen amb el moviment del vehicle i poden ajudar a reduir el mareig.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Els punts que es mostren a prop de les vores de la pantalla de l’iPhone es mouen amb el moviment del vehicle i poden ajudar a reduir el mareig.</string>
+		<key>Learn more…</key>
+		<string>Més informació…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Reducció del mareig per moviment</string>
+		<key>Off</key>
+		<string>Desactivats</string>
+		<key>On</key>
+		<string>Activats</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Senyals de moviment en vehicles</string>
+		<key>Turn off</key>
+		<string>Desactiva</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Senyals de moviment en vehicles</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Si el vehicle canvia de velocitat, els punts es mouen cap amunt i cap avall.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Si el vehicle gira, els punts es mouen d’un costat a l’altre.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Si aquesta opció està activada, els senyals de moviment en vehicles es mostraran fins que els desactivis. Perquè es mostrin sempre que es detecti que ets en un vehicle en marxa, selecciona l’opció “Automàtics”.</string>
+	</dict>
+	<key>cs</key>
+	<dict>
+		<key>Continue</key>
+		<string>Pokračovat</string>
+		<key>Done</key>
+		<string>Hotovo</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>U okrajů displeje iPadu se zobrazují tečky, které kopírují pohyb vozidla a můžou přispívat ke zmírňování kinetózy. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>U okrajů displeje iPhonu se zobrazují tečky, které kopírují pohyb vozidla a můžou přispívat ke zmírňování kinetózy. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>U okrajů displeje iPadu se zobrazují tečky, které kopírují pohyb vozidla a můžou přispět ke zmírňování kinetózy.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>U okrajů displeje iPhonu se zobrazují tečky, které kopírují pohyb vozidla a můžou přispět ke zmírňování kinetózy.</string>
+		<key>Learn more…</key>
+		<string>Další informace…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Můžou přispět ke zmírňování kinetózy</string>
+		<key>Off</key>
+		<string>Vypnuto</string>
+		<key>On</key>
+		<string>Zapnuto</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Zobrazit vodítka pro pohyb vozidla</string>
+		<key>Turn off</key>
+		<string>Vypnout</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Vodítka pro pohyb vozidla</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Při změně rychlosti vozidla se tečky pohybují dopředu a dozadu.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Když vozidlo zatáčí, tečky uhýbají do stran.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Při volbě Zapnuto se budou tečky zobrazovat, dokud je nevypnete. Volba Automaticky je zobrazí, když bude detekován pohyb vozidla.</string>
+	</dict>
+	<key>da</key>
+	<dict>
+		<key>Continue</key>
+		<string>Fortsæt</string>
+		<key>Done</key>
+		<string>OK</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Punkter vises nær kanterne af skærmen på iPad. Punkterne følger køretøjets bevægelser og kan hjælpe med at begrænse transportsyge. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Punkter vises nær kanterne af skærmen på iPhone. Punkterne følger køretøjets bevægelser og kan hjælpe med at begrænse transportsyge. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Punkter langs kanterne af iPad-skærmen bevæger sig i takt med køretøjets bevægelse og kan hjælpe med at begrænse transportsyge.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Punkter langs kanterne af iPhone-skærmen bevæger sig i takt med køretøjets bevægelse og kan hjælpe med at begrænse transportsyge.</string>
+		<key>Learn more…</key>
+		<string>Læs mere…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Kan hjælpe med at begrænse transportsyge</string>
+		<key>Off</key>
+		<string>Fra</string>
+		<key>On</key>
+		<string>Til</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Vis bevægelsessimulering til køretøj</string>
+		<key>Turn off</key>
+		<string>Slå fra</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Bevægelsessimulering til køretøj</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Når køretøjet ændrer hastighed, bevæger punkterne sig frem og tilbage.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Når køretøjet drejer, bevæger punkterne sig fra side til side.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Når funktionen er slået til, vises punkterne, indtil du slår dem fra. Vælg Automatisk for at vise punkterne, når der registreres et køretøj i bevægelse.</string>
+	</dict>
+	<key>de</key>
+	<dict>
+		<key>Continue</key>
+		<string>Fortfahren</string>
+		<key>Done</key>
+		<string>Fertig</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Punkte werden in der Nähe des Bildschirmrands deines iPad angezeigt. Sie folgen den Bewegungen des Fahrzeugs und können dabei helfen, Reisekrankheit zu verringern. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Punkte werden in der Nähe des Bildschirmrands deines iPhone angezeigt. Sie folgen den Bewegungen des Fahrzeugs und können dabei helfen, Reisekrankheit zu verringern. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Punkte, die am Bildschirmrand des iPad eingeblendet werden, bewegen sich zusammen mit den Bewegungen des Fahrzeugs und können Reisekrankheitssymptome verringern.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Punkte, die am Bildschirmrand des iPhone eingeblendet werden, bewegen sich zusammen mit den Bewegungen des Fahrzeugs und können Reisekrankheitssymptome verringern.</string>
+		<key>Learn more…</key>
+		<string>Weitere Infos …</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Können Reisekrankheit verringern</string>
+		<key>Off</key>
+		<string>Aus</string>
+		<key>On</key>
+		<string>Ein</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Fahrzeug-Bewegungshinweise anzeigen</string>
+		<key>Turn off</key>
+		<string>Deaktivieren</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Fahrzeug-Bewegungshinweise</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Beim Ändern der Geschwindigkeit bewegen sich die Punkte vor- und rückwärts</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Beim Fahren in Kurven bewegen sich die Punkte seitwärts</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Bei Aktivierung werden die Punkte angezeigt, bis du sie deaktivierst. Wähle „Automatisch“ aus, damit die Punkte angezeigt werden, sobald Fahrzeugbewegung erkannt wird.</string>
+	</dict>
+	<key>el</key>
+	<dict>
+		<key>Banner title</key>
+		<string>Ενδείξεις κίνησης οχήμ.</string>
+		<key>Continue</key>
+		<string>Συνέχεια</string>
+		<key>Done</key>
+		<string>Τέλος</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Εμφανίζονται κουκκίδες κοντά στις γωνίες της οθόνης του iPad και ακολουθούν την κίνησή του μειώνοντας ενδεχομένως την κινητική ναυτία. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Εμφανίζονται κουκκίδες κοντά στις γωνίες της οθόνης του iPhone και ακολουθούν την κίνησή του μειώνοντας ενδεχομένως την κινητική ναυτία. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Οι κουκκίδες που εμφανίζονται κοντά στα άκρα της οθόνης του iPad μετακινούνται μαζί με την κίνηση του οχήματος, και ενδέχεται να βοηθήσουν στη μείωση της κινητικής ναυτίας.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Οι κουκκίδες που εμφανίζονται κοντά στα άκρα της οθόνης του iPhone μετακινούνται μαζί με την κίνηση του οχήματος, και ενδέχεται να βοηθήσουν στη μείωση της κινητικής ναυτίας.</string>
+		<key>Learn more…</key>
+		<string>Μάθετε περισσότερα…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Πιθανή μείωση της κινητικής ναυτίας</string>
+		<key>Off</key>
+		<string>Όχι</string>
+		<key>On</key>
+		<string>Ναι</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Εμφάνιση ενδείξεων κίνησης οχήματος</string>
+		<key>Turn off</key>
+		<string>Απενεργοποίηση</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Ενδείξεις κίνησης οχήματος</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Όταν αυξάνεται ή μειώνεται η ταχύτητα του οχήματος, οι κουκκίδες κινούνται προς τα εμπρός και προς τα πίσω.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Όταν το όχημα στρίβει, οι κουκκίδες μετακινούνται δεξιά-αριστερά.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Όταν είναι ενεργοποιημένη αυτή η ρύθμιση, οι κουκκίδες θα εμφανίζονται μέχρι να τις απενεργοποιήσετε. Για εμφάνιση των κουκκίδων κατά την ανίχνευση κίνησης οχήματος, επιλέξτε το τμήμα «Αυτόματα».</string>
+	</dict>
+	<key>en_AU</key>
+	<dict>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>When the vehicle changes speed, dots move forwards and backwards.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>When turned on, the dots will display until you turn them off. Select Automatic to show the dots when vehicle motion is detected.</string>
+	</dict>
+	<key>en_GB</key>
+	<dict>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>When the vehicle changes speed, dots move forwards and back.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>When turned on, the dots will display until you turn them off. Select Automatic to show the dots when vehicle motion is detected.</string>
+	</dict>
+	<key>es</key>
+	<dict>
+		<key>Banner title</key>
+		<string>Indicadores de movimiento</string>
+		<key>Continue</key>
+		<string>Continuar</string>
+		<key>Done</key>
+		<string>OK</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Los puntos aparecen cerca de los bordes de la pantalla del iPad y siguen dinámicamente el movimiento del vehículo para ayudar a reducir el mareo. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Los puntos aparecen cerca de los bordes de la pantalla del iPhone y siguen dinámicamente el movimiento del vehículo para ayudar a reducir el mareo. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Los puntos que aparecen cerca de los bordes de la pantalla del iPad se desplazan con el movimiento del vehículo y pueden ayudarte a reducir la sensación de mareo.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Los puntos que aparecen cerca de los bordes de la pantalla del iPhone se desplazan con el movimiento del vehículo y pueden ayudarte a reducir la sensación de mareo.</string>
+		<key>Learn more…</key>
+		<string>Más información…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Reducción del mareo</string>
+		<key>Off</key>
+		<string>Desactivados</string>
+		<key>On</key>
+		<string>Activados</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Indicadores de movimiento en vehículos</string>
+		<key>Turn off</key>
+		<string>Desactivar</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Indicadores de movimiento en vehículos</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Cuando el vehículo cambia de velocidad, los puntos suben y bajan.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Cuando el vehículo gira, los puntos se mueven de lado a lado.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Cuando esta opción está activada, los indicadores se mostrarán hasta que los desactives. Si seleccionas la opción Automático, solo se mostrarán cuando se detecte que estás en un vehículo en movimiento.</string>
+	</dict>
+	<key>es_419</key>
+	<dict>
+		<key>Continue</key>
+		<string>Continuar</string>
+		<key>Done</key>
+		<string>Listo</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Cuando se detecta el movimiento de un vehículo, aparecen en los bordes de la pantalla de tu iPad puntos que siguen el movimiento y pueden ayudar a reducir el mareo. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Cuando se detecta el movimiento de un vehículo, aparecen en los bordes de la pantalla de tu iPhone puntos que siguen el movimiento y pueden ayudar a reducir el mareo. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Los puntos que aparecen cerca de los bordes del iPad se moverán junto con el vehículo, lo que podría ayudar a reducir el mareo por movimiento.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Los puntos que aparecen cerca de los bordes del iPhone se moverán junto con el vehículo, lo que podría ayudar a reducir el mareo por movimiento.</string>
+		<key>Learn more…</key>
+		<string>Obtén detalles…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Pueden ayudar a reducir el mareo por movimiento</string>
+		<key>Off</key>
+		<string>Desactivados</string>
+		<key>On</key>
+		<string>Activados</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Indicadores de movimiento</string>
+		<key>Turn off</key>
+		<string>Desactivar</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Indicadores de movimiento en vehículos</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Cuando el vehículo cambie de velocidad, los puntos se moverán hacia adelante y hacia atrás.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Cuando el vehículo dé la vuelta, los puntos se moverán de un lado a otro.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Si los activas, los indicadores se mantendrán en la pantalla hasta que los desactives. Selecciona la opción Automáticamente para que los puntos sólo se muestren cuando se detecte movimiento.</string>
+	</dict>
+	<key>es_US</key>
+	<dict>
+		<key>Continue</key>
+		<string>Continuar</string>
+		<key>Done</key>
+		<string>Listo</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Cuando se detecta el movimiento de un vehículo, aparecen en los bordes de la pantalla de tu iPad puntos que siguen el movimiento y pueden ayudar a reducir el mareo. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Cuando se detecta el movimiento de un vehículo, aparecen en los bordes de la pantalla de tu iPhone puntos que siguen el movimiento y pueden ayudar a reducir el mareo. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Los puntos que aparecen cerca de los bordes del iPad se moverán junto con el vehículo, lo que podría ayudar a reducir el mareo por movimiento.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Los puntos que aparecen cerca de los bordes del iPhone se moverán junto con el vehículo, lo que podría ayudar a reducir el mareo por movimiento.</string>
+		<key>Learn more…</key>
+		<string>Obtén detalles…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Pueden ayudar a reducir el mareo por movimiento</string>
+		<key>Off</key>
+		<string>Desactivados</string>
+		<key>On</key>
+		<string>Activados</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Indicadores de movimiento</string>
+		<key>Turn off</key>
+		<string>Desactivar</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Indicadores de movimiento en vehículos</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Cuando el vehículo cambie de velocidad, los puntos se moverán hacia adelante y hacia atrás.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Cuando el vehículo dé la vuelta, los puntos se moverán de un lado a otro.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Si los activas, los indicadores se mantendrán en la pantalla hasta que los desactives. Selecciona la opción Automáticamente para que los puntos sólo se muestren cuando se detecte movimiento.</string>
+	</dict>
+	<key>fi</key>
+	<dict>
+		<key>Continue</key>
+		<string>Jatka</string>
+		<key>Done</key>
+		<string>Valmis</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>iPadin näytön reunojen lähellä näkyy pisteitä. Ne seuraavat ajoneuvon liikettä ja saattavat auttaa vähentämään matkapahoinvointia. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>iPhonen näytön reunojen lähellä näkyy pisteitä. Ne seuraavat ajoneuvon liikettä ja saattavat auttaa vähentämään matkapahoinvointia. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPadin reunojen lähellä näkyvät pisteet liikkuvat ajoneuvon liikkeen mukana ja voivat auttaa vähentämään matkapahoinvointia.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPhonen reunojen lähellä näkyvät pisteet liikkuvat ajoneuvon liikkeen mukana ja voivat auttaa vähentämään matkapahoinvointia.</string>
+		<key>Learn more…</key>
+		<string>Lisätietoja…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Saattaa auttaa vähentämään matkapahoinvointia</string>
+		<key>Off</key>
+		<string>Pois päältä</string>
+		<key>On</key>
+		<string>Päällä</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Näytä liikeärsykkeet ajoneuvossa</string>
+		<key>Turn off</key>
+		<string>Laita pois päältä</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Liikeärsykkeet ajoneuvossa</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Kun ajoneuvon nopeus muuttuu, pisteet liikkuvat eteenpäin ja taaksepäin.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Kun ajoneuvo kääntyy, pisteet liikkuvat puolelta toiselle.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Kun päällä, liikeärsykepisteet näkyvät, kunnes laitat toiminnon pois päältä. Valitse Automaattinen, jos haluat pisteiden näkyvän, kun ajoneuvon havaitaan liikkuvan.</string>
+	</dict>
+	<key>fr</key>
+	<dict>
+		<key>Banner title</key>
+		<string>Indicateurs de mouvement</string>
+		<key>Continue</key>
+		<string>Continuer</string>
+		<key>Done</key>
+		<string>OK</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Des points apparaissent sur les bords de l’écran de votre iPad. Ces points suivent les mouvements du véhicule et peuvent aider à réduire votre mal des transports. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Des points apparaissent sur les bords de l’écran de votre iPhone. Ces points suivent les mouvements du véhicule et peuvent aider à réduire votre mal des transports. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Des points apparaissant près des bords de l’écran de l’iPad bougent avec les mouvements du véhicule pour aider à réduire le mal des transports.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Des points apparaissant près des bords de l’écran de l’iPhone bougent avec les mouvements du véhicule pour aider à réduire le mal des transports.</string>
+		<key>Learn more…</key>
+		<string>En savoir plus…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Réduction du mal des transports</string>
+		<key>Off</key>
+		<string>Non</string>
+		<key>On</key>
+		<string>Oui</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Afficher les indicateurs de mouvement du véhicule</string>
+		<key>Turn off</key>
+		<string>Désactiver</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Indicateurs de mouvement du véhicule</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Lorsque le véhicule change de vitesse, les points avancent ou reculent.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Lorsque le véhicule tourne, les points se déplacent d’un côté à l’autre.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Si les points sont activés, ils s’affichent jusqu’à ce que vous les désactiviez. Sélectionnez Automatiques pour afficher les points lorsque des mouvements du véhicule sont détectés.</string>
+	</dict>
+	<key>fr_CA</key>
+	<dict>
+		<key>Continue</key>
+		<string>Continuer</string>
+		<key>Done</key>
+		<string>OK</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Des points apparaissent vers les bords de l’écran de l’iPad. Ces points suivent les mouvements du véhicule et peuvent contribuer à réduire le mal des transports. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Des points apparaissent vers les bords de l’écran de l’iPhone. Ces points suivent les mouvements du véhicule et peuvent contribuer à réduire le mal des transports. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Les points qui s’affichent le long des bords de l’écran de l’iPad se déplacent en fonction des mouvements du véhicule et pourraient contribuer à réduire le mal des transports.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Les points qui s’affichent le long des bords de l’écran de l’iPhone se déplacent en fonction des mouvements du véhicule et pourraient contribuer à réduire le mal des transports.</string>
+		<key>Learn more…</key>
+		<string>En savoir plus…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Susceptibles de réduire le mal des transports</string>
+		<key>Off</key>
+		<string>Non</string>
+		<key>On</key>
+		<string>Oui</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Afficher les signaux de mouvement de véhicule</string>
+		<key>Turn off</key>
+		<string>Désactiver</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Signaux de mouvement de véhicule</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Quand la vitesse du véhicule varie, les points bougent vers l’avant et l’arrière.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Quand le véhicule tourne, les points bougent latéralement.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Lorsque la fonctionnalité est activée, les points s’affichent jusqu’à ce que vous les désactiviez. Sélectionnez Automatique pour afficher les points uniquement lorsqu’un déplacement en véhicule est détecté.</string>
+	</dict>
+	<key>gu</key>
+	<dict>
+		<key>Continue</key>
+		<string>આગળ વધો</string>
+		<key>Done</key>
+		<string>પૂર્ણ</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>ડૉટ તમારા iPad સ્ક્રીનની કિનારી નજીક દેખાય છે. તે વાહનની મુવમેંટને ફૉલો કરે છે અને મોશન સિકનેસ ઓછી કરવામાં મદદરૂપ થઈ શકે છે. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>ડૉટ તમારા iPhone સ્ક્રીનની કિનારી નજીક દેખાય છે. તે વાહનની મુવમેંટને ફૉલો કરે છે અને મોશન સિકનેસ ઓછી કરવામાં મદદરૂપ થઈ શકે છે. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>તમારા iPad સ્ક્રીનની કિનારી નજીક દેખાતા ડૉટ વાહનની ગતિ સાથે મુવ કરે છે અને મોશન સિકનેસ ઓછી કરવામાં મદદરૂપ થઈ શકે છે.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>તમારા iPhone સ્ક્રીનની કિનારી નજીક દેખાતા ડૉટ વાહનની ગતિ સાથે મુવ કરે છે અને મોશન સિકનેસ ઓછી કરવામાં મદદરૂપ થઈ શકે છે.</string>
+		<key>Learn more…</key>
+		<string>વધુ જાણો…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>મોશન સિકનેસ ઓછી કરવામાં મદદરૂપ થઈ શકે છે</string>
+		<key>Off</key>
+		<string>બંધ</string>
+		<key>On</key>
+		<string>ચાલુ</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>વાહનની ગતિના સંકેત બતાવો</string>
+		<key>Turn off</key>
+		<string>બંધ કરો</string>
+		<key>Vehicle Motion Cues</key>
+		<string>વાહનની ગતિના સંકેત</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>જ્યારે વાહનની સ્પીડ બદલાય ત્યારે ડૉટ આગળ અને પાછળ મુવ કરે છે.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>જ્યારે વાહન ટર્ન લે ત્યારે ડૉટ એક બાજુથી બીજી બાજુ તરફ મુવ કરે છે.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>ચાલુ હોય ત્યારે ડૉટ ત્યાં સુધી ડિસ્પ્લે થાશે જ્યાં સુધી તમે તેને બંધ કરતા નથી. વાહનના મોશન ડિટેક્ટ થાય ત્યારે ડૉટને ઑટોમૅટિક બતાવવાનું સિલેક્ટ કરો.</string>
+	</dict>
+	<key>he</key>
+	<dict>
+		<key>Continue</key>
+		<string>המשך</string>
+		<key>Done</key>
+		<string>סיום</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>נקודות מופיעות סמוך לקצוות מסך ה-iPad. הן עוקבות אחרי תנועת הרכב ועשויות לעזור בהפחתת תסמיני מחלת הנסיעה. ‏%@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>נקודות מופיעות סמוך לקצוות מסך ה-iPhone. הן עוקבות אחרי תנועת הרכב ועשויות לעזור בהפחתת תסמיני מחלת הנסיעה. ‏%@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>נקודות שמופיעות סמוך לקצוות מסך ה-iPad נעות עם תנועת הרכב ועשויות לסייע בהפחתת תסמיני מחלת הנסיעה.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>נקודות שמופיעות סמוך לקצוות מסך ה-iPhone נעות עם תנועת הרכב ועשויות לסייע בהפחתת תסמיני מחלת הנסיעה.</string>
+		<key>Learn more…</key>
+		<string>פרטים נוספים…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>סיוע אפשרי בהפחתה של תסמיני מחלת הנסיעה</string>
+		<key>Off</key>
+		<string>כבויים</string>
+		<key>On</key>
+		<string>פעילים</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>הצגת אותות תנועה ברכב</string>
+		<key>Turn off</key>
+		<string>כיבוי</string>
+		<key>Vehicle Motion Cues</key>
+		<string>אותות תנועה ברכב</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>כשהרכב משנה את מהירות הנסיעה, הנקודות זזות קדימה ואחורה.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>כשהרכב פונה, הנקודות זזות מצד לצד.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>כאשר הן מופעלות, נקודות תנועה ברכב יוצגו עד שיכובו. ניתן לבחור באפשרות ״אוטומטית״ להצגת הנקודות כשמזוהה תנועה של הרכב.</string>
+	</dict>
+	<key>hi</key>
+	<dict>
+		<key>Continue</key>
+		<string>जारी रखें</string>
+		<key>Done</key>
+		<string>पूर्ण</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>आपकी iPad स्क्रीन के किनारों के पास बिंदु दिखाई देने लगते हैं। वे वाहन की गति को फ़ॉलो करते हैं और मोशन सिकनेस कम करने में मदद कर सकते हैं। %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>आपकी iPhone स्क्रीन के किनारों के पास बिंदु दिखाई देने लगते हैं। वे वाहन की गति को फ़ॉलो करते हैं और मोशन सिकनेस कम करने में मदद कर सकते हैं। %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPad स्क्रीन कोनों के पास दिखाई देने वाले बिंदु वाहन की गति के साथ चलते हैं और मोशन सिकनेस कम करने में मदद मिल सकती है।</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPhone स्क्रीन कोनों के पास दिखाई देने वाले बिंदु वाहन की गति के साथ चलते हैं और मोशन सिकनेस कम करने में मदद मिल सकती है।</string>
+		<key>Learn more…</key>
+		<string>अधिक जानें…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>मोशन सिकनेस कम करने में मदद मिल सकती है</string>
+		<key>Off</key>
+		<string>बंद</string>
+		<key>On</key>
+		<string>चालू</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>वाहन का गति संकेत दिखाएँ</string>
+		<key>Turn off</key>
+		<string>बंद करें</string>
+		<key>Vehicle Motion Cues</key>
+		<string>वाहन का गति संकेत</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>जब वाहन की गति बदलती है, तो बिंदु आगे की ओर और पीछे की ओर मूव करते हैं।</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>वाहन के मुड़ने पर डॉट अग़ल-बग़ल मूव करते हैं।</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>चालू करने पर, डॉट उस समय तक दिखाई देंगे जब तक कि आप उन्हें बंद नहीं कर देते। वाहन की गति का पता चलने पर डॉट दिखाने के लिए ऑटोमैटिक चुनें।</string>
+	</dict>
+	<key>hr</key>
+	<dict>
+		<key>Continue</key>
+		<string>Nastavi</string>
+		<key>Done</key>
+		<string>OK</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Točke se prikazuju blizu rubova zaslona iPada. One prate kretanje vozila i mogu pomoći smanjiti mučninu tijekom putovanja. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Točke se prikazuju blizu rubova zaslona iPhonea. One prate kretanje vozila i mogu pomoći smanjiti mučninu tijekom putovanja. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Točke koje se prikazuju blizu rubova zaslona iPada pomiču se tijekom kretanja vozila i mogu pomoći smanjiti mučninu tijekom putovanja.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Točke koje se prikazuju blizu rubova zaslona iPhonea pomiču se tijekom kretanja vozila i mogu pomoći smanjiti mučninu tijekom putovanja.</string>
+		<key>Learn more…</key>
+		<string>Saznajte više…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Može pomoći smanjiti mučninu tijekom putovanja</string>
+		<key>Off</key>
+		<string>Isključeno</string>
+		<key>On</key>
+		<string>Uključeno</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Prikaži Znakove kretanja vozila</string>
+		<key>Turn off</key>
+		<string>Isključi</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Znakovi kretanja vozila</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Kad vozilo promijeni brzinu, točke se pomiču unaprijed i unatrag.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Kad vozilo skreće, točke se pomiču s jedne u drugu stranu.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Kad je uključeno, prikazivat će se točke sve dok ih ne isključite. Odaberite Automatski za prikazivanje točaka kad je detektirano kretanje vozila.</string>
+	</dict>
+	<key>hu</key>
+	<dict>
+		<key>Continue</key>
+		<string>Folytatás</string>
+		<key>Done</key>
+		<string>Kész</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Pontok jelennek meg az iPad képernyőjének szélei közelében. A pontok követik a jármű mozgását, és így segíthetnek csökkenteni a mozgás által okozott rosszullétet. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Pontok jelennek meg az iPhone képernyőjének szélei közelében. A pontok követik a jármű mozgását, és így segíthetnek csökkenteni a mozgás által okozott rosszullétet. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Az iPad képernyőjének szélén megjelenő pontok a jármű mozgását követik, és segíthetnek csökkenteni a mozgás által okozott rosszullétet.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Az iPhone képernyőjének szélén megjelenő pontok a jármű mozgását követik, és segíthetnek csökkenteni a mozgás által okozott rosszullétet.</string>
+		<key>Learn more…</key>
+		<string>Bővebben…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Segíthet csökkenteni a mozgás által okozott rosszullétet</string>
+		<key>Off</key>
+		<string>Ki</string>
+		<key>On</key>
+		<string>Be</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Járműmozgási jelölők megjelenítése</string>
+		<key>Turn off</key>
+		<string>Kikapcsolás</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Járműmozgási jelölők</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Ha a jármű sebessége változik, akkor a pontok előrefelé és hátrafelé mozdulnak el.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Amikor a jármű kanyarodik, a pontok oldalirányban mozdulnak el.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Amikor be van kapcsolva, a pontok láthatók lesznek, amíg ki nem kapcsolja őket. Ha az Automatikus beállítást választja, járműmozgás észlelésekor jelennek meg a pontok.</string>
+	</dict>
+	<key>id</key>
+	<dict>
+		<key>Continue</key>
+		<string>Lanjutkan</string>
+		<key>Done</key>
+		<string>Selesai</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Titik muncul di dekat tepi layar iPad Anda. Titik mengikuti gerakan kendaraan dan dapat membantu mengurangi mabuk perjalanan. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Titik muncul di dekat tepi layar iPhone Anda. Titik mengikuti gerakan kendaraan dan dapat membantu mengurangi mabuk perjalanan. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Titik yang muncul di dekat tepi layar iPad bergerak mengikuti gerakan kendaraan dan dapat membantu mengurangi mabuk perjalanan.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Titik yang muncul di dekat tepi layar iPhone bergerak mengikuti gerakan kendaraan dan dapat membantu mengurangi mabuk perjalanan.</string>
+		<key>Learn more…</key>
+		<string>Lebih lanjut…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Dapat Membantu Mengurangi Mabuk Perjalanan</string>
+		<key>Off</key>
+		<string>Mati</string>
+		<key>On</key>
+		<string>Nyala</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Tampilkan Petunjuk Gerakan Kendaraan</string>
+		<key>Turn off</key>
+		<string>Matikan</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Petunjuk Gerakan Kendaraan</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Saat kecepatan kendaraan berubah, titik akan bergerak maju dan mundur.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Saat kendaraan belok, titik pindah dari sisi ke sisi.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Jika dinyalakan, titik akan ditampilkan hingga Anda mematikannya. Pilih Otomatis untuk menampilkan titik saat gerakan kendaraan terdeteksi.</string>
+	</dict>
+	<key>it</key>
+	<dict>
+		<key>Continue</key>
+		<string>Continua</string>
+		<key>Done</key>
+		<string>Fine</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Sui bordi dello schermo di iPad appaiono dei punti. Questi aiuti visivi seguono il movimento e possono ridurre la sensazione di malessere provata durante la lettura a bordo. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Sui bordi dello schermo di iPhone appaiono dei punti. Questi aiuti visivi seguono il movimento e possono ridurre la sensazione di malessere provata durante la lettura a bordo. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>I punti mostrati sui bordi dello schermo di iPad si spostano in base al movimento del veicolo e possono ridurre la sensazione di malessere provata durante la lettura a bordo.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>I punti mostrati sui bordi dello schermo di iPhone si spostano in base al movimento del veicolo e possono ridurre la sensazione di malessere provata durante la lettura a bordo.</string>
+		<key>Learn more…</key>
+		<string>Scopri di più…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Potenziale riduzione del malessere</string>
+		<key>Off</key>
+		<string>No</string>
+		<key>On</key>
+		<string>Sì</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Mostra indicatori di movimento nei veicoli</string>
+		<key>Turn off</key>
+		<string>Disattiva</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Indicatori di movimento nei veicoli</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Quando la velocità del veicolo cambia, i punti si spostano avanti e indietro.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Quando il veicolo svolta, i punti si spostano a destra e a sinistra.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Quando l’opzione è impostata su Sì, i punti indicatori di movimento del veicolo sono visibili fino a quando non li disattivi. Seleziona “In automatico” per mostrare i punti quando viene rilevato che il veicolo si sta muovendo.</string>
+	</dict>
+	<key>ja</key>
+	<dict>
+		<key>Continue</key>
+		<string>続ける</string>
+		<key>Done</key>
+		<string>完了</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>点はiPadの画面の端の近くに表示されます。これらの点は車両の動きに追従し、乗り物酔いの軽減に役立つ可能性があります。%@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>点はiPhoneの画面の端の近くに表示されます。これらの点は車両の動きに追従し、乗り物酔いの軽減に役立つ可能性があります。%@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPadの画面の端付近に表示される点は、車両の動きに合わせて動き、乗り物酔いの軽減に役立つ可能性があります。</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPhoneの画面の端付近に表示される点は、車両の動きに合わせて動き、乗り物酔いの軽減に役立つ可能性があります。</string>
+		<key>Learn more…</key>
+		<string>詳しい情報…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>乗り物酔いの軽減に役立つ可能性があります</string>
+		<key>Off</key>
+		<string>オフ</string>
+		<key>On</key>
+		<string>オン</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>車両モーションキューを表示</string>
+		<key>Turn off</key>
+		<string>オフに変更</string>
+		<key>Vehicle Motion Cues</key>
+		<string>車両モーションキュー</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>車両の速度が変わると、点は前後に動きます。</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>車両が曲がるときは、点は横に動きます。</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>オンにすると、オフにするまで車両の動きの点が表示されます。車両の動きが検知されたときに点を表示するには、“自動”を選択します。</string>
+	</dict>
+	<key>kk</key>
+	<dict>
+		<key>Continue</key>
+		<string>Жалғастыру</string>
+		<key>Done</key>
+		<string>Дайын</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Нүктелер iPad экранының жиектерінде пайда болады. Олар көліктің қозғалысына қарай өзгеріп тұрады және қозғалыс әсерінен бас айналуды азайтуға көмектесуі мүмкін. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Нүктелер iPhone экранының жиектерінде пайда болады. Олар көліктің қозғалысына қарай өзгеріп тұрады және қозғалыс әсерінен бас айналуды азайтуға көмектесуі мүмкін. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPad экранының жиектерінде пайда болған нүктелер көлікпен бірге қозғалады және қозғалыс әсерінен бас айналуды азайтуға көмектесуі мүмкін.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPhone экранының жиектерінде пайда болған нүктелер көлікпен бірге қозғалады және қозғалыс әсерінен бас айналуды азайтуға көмектесуі мүмкін.</string>
+		<key>Learn more…</key>
+		<string>Толығырақ…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Қозғалыс әсерінен бас айналуды азайтуға көмектесуі мүмкін</string>
+		<key>Off</key>
+		<string>Өшірулі</string>
+		<key>On</key>
+		<string>Қосулы</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Көліктің қозғалыс белгілерін көрсету</string>
+		<key>Turn off</key>
+		<string>Өшіру</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Көліктің қозғалыс белгілері</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Көлік жылдамдығы өзгерген кезде, нүктелер алға немесе артқа жылжиды.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Көлік бұрылғанда, нүктелер оң немесе сол жаққа жылжиды.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Функция қосылған кезде, нүктелер өшірілгенше көрсетіледі. Көлік қозғалысы анықталған кезде нүктелер көрсетілуі үшін, «Автоматты» опциясын таңдаңыз.</string>
+	</dict>
+	<key>kn</key>
+	<dict>
+		<key>Continue</key>
+		<string>ಮುಂದುವರಿಸಿ</string>
+		<key>Done</key>
+		<string>ಮುಗಿದಿದೆ</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>ಡಾಟ್‌ಗಳು ನಿಮ್ಮ iPad ಸ್ಕ್ರೀನ್‌ನ ಅಂಚುಗಳ ಸಮೀಪದಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತವೆ. ಅವು ವಾಹನದ ಚಲನೆಯನ್ನು ಅನುಸರಿಸುತ್ತವೆ ಮತ್ತು ಮೋಷನ್ ಸಿಕ್‌ನೆಸ್ ಅನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಸಹಾಯ ಮಾಡಬಹುದು. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>ಡಾಟ್‌ಗಳು ನಿಮ್ಮ iPhone ಸ್ಕ್ರೀನ್‌ನ ಅಂಚುಗಳ ಸಮೀಪದಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತವೆ. ಅವು ವಾಹನದ ಚಲನೆಯನ್ನು ಅನುಸರಿಸುತ್ತವೆ ಮತ್ತು ಮೋಷನ್ ಸಿಕ್‌ನೆಸ್ ಅನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಸಹಾಯ ಮಾಡಬಹುದು. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPad ಸ್ಕ್ರೀನ್ ಅಂಚುಗಳ ಸಮೀಪ ಕಾಣಿಸಿಕೊಳ್ಳುವ ಡಾಟ್‌ಗಳು ವಾಹನದ ಚಲನೆಯೊಂದಿಗೆ ಮೂವ್ ಆಗುತ್ತವೆ ಹಾಗೂ ಮೋಷನ್ ಸಿಕ್‌ನೆಸ್ ಅನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಸಹಾಯ ಮಾಡಬಹುದು.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPhone ಸ್ಕ್ರೀನ್ ಅಂಚುಗಳ ಸಮೀಪ ಕಾಣಿಸಿಕೊಳ್ಳುವ ಡಾಟ್‌ಗಳು ವಾಹನದ ಚಲನೆಯೊಂದಿಗೆ ಮೂವ್ ಆಗುತ್ತವೆ ಹಾಗೂ ಮೋಷನ್ ಸಿಕ್‌ನೆಸ್ ಅನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಸಹಾಯ ಮಾಡಬಹುದು.</string>
+		<key>Learn more…</key>
+		<string>ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>ಮೋಷನ್ ಸಿಕ್‌ನೆಸ್ ಕಡಿಮೆ ಮಾಡಲು ಸಹಾಯ ಮಾಡಬಹುದು</string>
+		<key>Off</key>
+		<string>ಆಫ್</string>
+		<key>On</key>
+		<string>ಆನ್</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>ವಾಹನ ಚಲನೆಯ ಸೂಚನೆಗಳನ್ನು ತೋರಿಸಿ</string>
+		<key>Turn off</key>
+		<string>ಆಫ್ ಮಾಡಿ</string>
+		<key>Vehicle Motion Cues</key>
+		<string>ವಾಹನ ಚಲನೆಯ ಸೂಚನೆಗಳು</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>ವಾಹನವು ವೇಗವನ್ನು ಬದಲಾಯಿಸಿದಾಗ, ಡಾಟ್‌ಗಳು ಮುಂದಕ್ಕೆ ಮತ್ತು ಹಿಂದಕ್ಕೆ ಮೂವ್ ಆಗುತ್ತವೆ.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>ವಾಹನವು ತಿರುಗಿದಾಗ, ಡಾಟ್‌ಗಳು ಬದಿಯಿಂದ ಬದಿಗೆ ಮೂವ್ ಆಗುತ್ತವೆ.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>ಆನ್ ಮಾಡಿದಾಗ, ನೀವು ಅವುಗಳನ್ನು ಆಫ್ ಮಾಡುವವರೆಗೂ ವಾಹನ ಚಲನೆ ಡಾಟ್‌ಗಳು ಡಿಸ್‌ಪ್ಲೇ ಆಗುತ್ತವೆ. ವಾಹನದ ಚಲನೆ ಪತ್ತೆಯಾದಾಗ ಡಾಟ್‌ಗಳನ್ನು ತೋರಿಸಲು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಆಯ್ಕೆಮಾಡಿ.</string>
+	</dict>
+	<key>ko</key>
+	<dict>
+		<key>Continue</key>
+		<string>계속</string>
+		<key>Done</key>
+		<string>완료</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>iPad 화면 가장자리 근처에 점이 표시됩니다. 점이 차량의 움직임을 따라가며, 멀미를 줄이는 데 도움을 줄 수 있습니다. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>iPhone 화면 가장자리 근처에 점이 표시됩니다. 점이 차량의 움직임을 따라가며, 멀미를 줄이는 데 도움을 줄 수 있습니다. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPad 화면 가장자리에 표시되는 점이 차량의 움직임을 따라 이동하며, 멀미를 줄이는 데 도움을 줄 수 있습니다.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPhone 화면 가장자리에 표시되는 점이 차량의 움직임을 따라 이동하며, 멀미를 줄이는 데 도움을 줄 수 있습니다.</string>
+		<key>Learn more…</key>
+		<string>더 알⁠아⁠보⁠기…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>멀미 완화에 도움</string>
+		<key>Off</key>
+		<string>끔</string>
+		<key>On</key>
+		<string>켬</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>차량 모션큐 보기</string>
+		<key>Turn off</key>
+		<string>끄기</string>
+		<key>Vehicle Motion Cues</key>
+		<string>차량 모션큐</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>차량의 속도가 변하면 점이 앞뒤로 움직입니다.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>차량이 회전하면 점이 양옆으로 움직입니다.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>이 기능을 켜면, 기능을 끌 때까지 차량의 움직임에 따라서 점이 표시됩니다. 차량의 움직임이 감지될 때 점을 표시하려면 ‘자동’을 선택하십시오.</string>
+	</dict>
+	<key>lt</key>
+	<dict>
+		<key>Banner title</key>
+		<string>Transporto priemonės judėjimo žymės</string>
+		<key>Continue</key>
+		<string>Tęsti</string>
+		<key>Done</key>
+		<string>Atlikta</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Taškai rodomi šalia „iPad“ ekrano kraštų. Jų pateikimas derinamas pagal transporto priemonės judėjimą ir gali padėti sumažinti supimo ligos simptomus. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Taškai rodomi šalia „iPhone“ ekrano kraštų. Jų pateikimas derinamas pagal transporto priemonės judėjimą ir gali padėti sumažinti supimo ligos simptomus. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Šalia „iPad“ ekrano krašto rodomi taškai juda kartu su transporto priemone ir gali padėti sumažinti pykinimą važiuojant.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Šalia „iPhone“ ekrano krašto rodomi taškai juda kartu su transporto priemone ir gali padėti sumažinti pykinimą važiuojant.</string>
+		<key>Learn more…</key>
+		<string>Sužinokite daugiau…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Gali padėti sumažinti pykinimą važiuojant</string>
+		<key>Off</key>
+		<string>Išjungta</string>
+		<key>On</key>
+		<string>Įjungta</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Rodyti transporto priemonės judėjimo žymes</string>
+		<key>Turn off</key>
+		<string>Išjungti</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Transporto judėjimas</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Transporto priemonei keičiant greitį, taškai juda pirmyn ir atgal.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Transporto priemonei sukant, taškai juda iš vienos pusės į kitą.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Įjungus taškai bus rodomi tol, kol juos išjungsite. Pasirinkus „Automatiškai“, transporto priemonės taškai bus rodomi aptiktus transporto priemonės judėjimą.</string>
+	</dict>
+	<key>ml</key>
+	<dict>
+		<key>Continue</key>
+		<string>തുടരൂ</string>
+		<key>Done</key>
+		<string>പൂർത്തിയായി</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>നിങ്ങളുടെ iPad സ്ക്രീനിന്റെ അരികുകൾക്ക് സമീപം ഡോട്ടുകൾ ദൃശ്യമാകുന്നു. അവ വാഹനത്തിന്റെ ചലനത്തെ പിന്തുടരുകയും മോഷൻ സിക്ക്നസ് കുറയ്ക്കാൻ സഹായിക്കുകയും ചെയ്യും. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>നിങ്ങളുടെ iPhone സ്ക്രീനിന്റെ അരികുകൾക്ക് സമീപം ഡോട്ടുകൾ ദൃശ്യമാകുന്നു. അവ വാഹനത്തിന്റെ ചലനത്തെ പിന്തുടരുകയും മോഷൻ സിക്ക്നസ് കുറയ്ക്കാൻ സഹായിക്കുകയും ചെയ്യും. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPad സ്ക്രീൻ അരികുകൾക്ക് സമീപം ദൃശ്യമാകുന്ന ഡോട്ടുകൾ വാഹനത്തിന്റെ ചലനത്തിനൊപ്പം നീങ്ങുകയും മോഷൻ സിക്ക്നസ് കുറയ്ക്കാൻ സഹായിക്കുകയും ചെയ്യും.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPhone സ്ക്രീൻ അരികുകൾക്ക് സമീപം ദൃശ്യമാകുന്ന ഡോട്ടുകൾ വാഹനത്തിന്റെ ചലനത്തിനൊപ്പം നീങ്ങുകയും മോഷൻ സിക്ക്നസ് കുറയ്ക്കാൻ സഹായിക്കുകയും ചെയ്യും.</string>
+		<key>Learn more…</key>
+		<string>കൂടുതൽ അറിയൂ…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>മോഷൻ സിക്ക്നസ് കുറയ്ക്കാൻ സഹായിച്ചേക്കാം</string>
+		<key>Off</key>
+		<string>ഓഫ്</string>
+		<key>On</key>
+		<string>ഓൺ</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>വാഹന ചലന സൂചനകൾ കാണിക്കൂ</string>
+		<key>Turn off</key>
+		<string>ഓഫ് ചെയ്യൂ</string>
+		<key>Vehicle Motion Cues</key>
+		<string>വാഹന ചലന സൂചനകൾ</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>വാഹനത്തിന്റെ വേഗത മാറുമ്പോൾ ഡോട്ടുകൾ മുന്നോട്ടും പിന്നോട്ടും നീങ്ങുന്നു.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>വാഹനം തിരിയുമ്പോൾ, ഡോട്ടുകൾ വശങ്ങളിലേക്ക് നീങ്ങുന്നു.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>ഓണായിരിക്കുമ്പോൾ, ഡോട്ടുകൾ നിങ്ങൾ അവ ഓഫാക്കുന്നത് വരെ പ്രദർശിപ്പിക്കും. വാഹനത്തിന്റെ ചലനം കണ്ടെത്തുമ്പോൾ ഡോട്ടുകൾ കാണിക്കാൻ ഓട്ടോമാറ്റിക് സെലക്റ്റ് ചെയ്യൂ.</string>
+	</dict>
+	<key>mr</key>
+	<dict>
+		<key>Continue</key>
+		<string>चालू ठेवा</string>
+		<key>Done</key>
+		<string>झाले</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>तुमच्या iPad स्क्रीनच्या कडांवर डॉट दिसतात. ते वाहनाच्या हालचालींना फॉलो करतात आणि मोशन सिकनेस कमी करण्यास मदत करू शकतात. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>तुमच्या iPhone स्क्रीनच्या कडांवर डॉट दिसतात. ते वाहनाच्या गतीला फॉलो करतात आणि मोशन सिकनेस कमी करण्यास मदत करू शकतात. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPad स्क्रीनच्या कडांवर दिसणारे बिंदू वाहनाच्या गतीप्रमाणे हलतात आणि मोशन सिकनेस कमी करण्यास मदत करू शकतात.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPhone स्क्रीनच्या कडांवर दिसणारे बिंदू वाहनाच्या गतीप्रमाणे हलतात आणि मोशन सिकनेस कमी करण्यास मदत करू शकतात.</string>
+		<key>Learn more…</key>
+		<string>अधिक जाणून घ्या…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>मोशन सिकनेस कमी करण्यास मदत करू शकते</string>
+		<key>Off</key>
+		<string>ऑफ</string>
+		<key>On</key>
+		<string>ऑन</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>वाहनाचे गती संकेत दाखवा</string>
+		<key>Turn off</key>
+		<string>बंद करा</string>
+		<key>Vehicle Motion Cues</key>
+		<string>वाहनाचे गती संकेत</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>जेव्हा वाहनाची गती बदलते, डॉट पुढे आणि मागे मूव्ह करतात.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>जेव्हा वाहन वळते, डॉट एका बाजूकडून दुसरीकडे मूव्ह करतात.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>चालू केल्यावर, डॉट्स तुम्ही त्यांना बंद करत नाही तोपर्यंत दिसतील. वाहनाची गती आढळून आल्यानंतर डॉट दाखवण्यासाठी ऑटोमॅटिक निवडा.</string>
+	</dict>
+	<key>ms</key>
+	<dict>
+		<key>Continue</key>
+		<string>Teruskan</string>
+		<key>Done</key>
+		<string>Selesai</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Titik kelihatan berdekatan pinggir skrin iPad anda. Ia mengikuti pergerakan kenderaan dan mungkin membantu mengurangkan mabuk gerak. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Titik kelihatan berdekatan pinggir skrin iPhone anda. Ia mengikuti pergerakan kenderaan dan mungkin membantu mengurangkan mabuk gerak. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Titik yang kelihatan berdekatan pinggir skrin iPad bergerak dengan pergerakan kenderaan dan mungkin membantu mengurangkan mabuk gerak.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Titik yang kelihatan berdekatan pinggir skrin iPhone bergerak dengan pergerakan kenderaan dan mungkin membantu mengurangkan mabuk gerak.</string>
+		<key>Learn more…</key>
+		<string>Ketahui lebih lanjut…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Mungkin Membantu Mengurangkan Mabuk Gerak</string>
+		<key>Off</key>
+		<string>Tak Aktif</string>
+		<key>On</key>
+		<string>Aktif</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Tunjukkan Tanda Pergerakan Kenderaan</string>
+		<key>Turn off</key>
+		<string>Nyahaktifkan</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Tanda Pergerakan Kenderaan</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Apabila kenderaan menukar kelajuan, titik bergerak ke depan dan belakang.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Apabila kenderaan membelok, titik bergerak dari sisi ke sisi.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Apabila Diaktifkan, titik akan dipaparkan sehingga anda Menyahaktifkannya. Pilih Automatik untuk menunjukkan titik apabila pergerakan kenderaan dikesan.</string>
+	</dict>
+	<key>nl</key>
+	<dict>
+		<key>Banner title</key>
+		<string>Bewegingsaanwijzingen voertuig</string>
+		<key>Continue</key>
+		<string>Ga door</string>
+		<key>Done</key>
+		<string>Gereed</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Er verschijnen stippen in de buurt van de randen van het iPad-scherm. Ze volgen de beweging van het voertuig en kunnen helpen bij het verminderen van bewegingsziekte. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Er verschijnen stippen in de buurt van de randen van het iPhone-scherm. Ze volgen de beweging van het voertuig en kunnen helpen bij het verminderen van bewegingsziekte. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Stippen aan de rand van het iPad-scherm bewegen mee met de beweging van het voertuig en kunnen helpen om bewegingsziekte te verminderen.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Stippen aan de rand van het iPhone-scherm bewegen mee met de beweging van het voertuig en kunnen helpen om bewegingsziekte te verminderen.</string>
+		<key>Learn more…</key>
+		<string>Meer informatie…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Kan helpen bij het verminderen van bewegingsziekte</string>
+		<key>Off</key>
+		<string>Uit</string>
+		<key>On</key>
+		<string>Aan</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Toon bewegingsaanwijzingen van voertuig</string>
+		<key>Turn off</key>
+		<string>Schakel uit</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Bewegings­aanwijzing voertuig</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Wanneer het voertuig van snelheid verandert, bewegen de stippen vooruit en achteruit.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Wanneer het voertuig van richting verandert, bewegen de stippen heen en weer.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Met 'Aan' worden de stippen weergegeven totdat je ze instelt op 'Uit'. Selecteer 'Automatisch' om de stippen alleen weer te geven wanneer beweging van een voertuig wordt gedetecteerd.</string>
+	</dict>
+	<key>no</key>
+	<dict>
+		<key>Continue</key>
+		<string>Fortsett</string>
+		<key>Done</key>
+		<string>Ferdig</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Prikker vises nær kanten av iPad-skjermen. Prikkene følger bevegelsene til kjøretøyet og kan redusere reisesyke. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Prikker vises nær kanten av iPhone-skjermen. Prikkene følger bevegelsene til kjøretøyet og kan redusere reisesyke. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Prikker langs kantene av iPad-skjermen flytter seg i takt med kjøretøyets bevegelse og kan være med på å redusere reisesyke.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Prikker langs kantene av iPhone-skjermen flytter seg i takt med kjøretøyets bevegelse og kan være med på å redusere reisesyke.</string>
+		<key>Learn more…</key>
+		<string>Finn ut mer…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Kan redusere reisesyke</string>
+		<key>Off</key>
+		<string>Av</string>
+		<key>On</key>
+		<string>På</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Vis Bevegelseshint i kjøretøy</string>
+		<key>Turn off</key>
+		<string>Slå av</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Bevegelseshint i kjøretøy</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Når kjøretøyet endrer fart, beveger prikkene seg framover eller bakover.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Når kjøretøyet svinger, beveger prikkene seg fra side til side.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Når aktivert vil prikkene vises fram til du slår dem av. Velg automatisk for å vise prikkene når det registeres bevegelse i kjøretøyet.</string>
+	</dict>
+	<key>or</key>
+	<dict>
+		<key>Continue</key>
+		<string>ଜାରି ରଖନ୍ତୁ</string>
+		<key>Done</key>
+		<string>ସମ୍ପୂର୍ଣ୍ଣ</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>ଆପଣଙ୍କ iPad ସ୍କ୍ରୀନ୍‌ର ଧାର ନିକଟରେ ବିନ୍ଦୁଗୁଡ଼ିକ ଦୃଶ୍ଯମାନ ହୋଇଥାଏ। ସେଗୁଡ଼ିକ ଗାଡ଼ିର ଗତିକୁ ଅନୁସରଣ କରେ ଏବଂ ମୋଶନ୍‌ ସିକ୍‌ନେସ୍ କମ୍‌ କରିବାରେ ସହାୟତା କରିପାରେ। %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>ଆପଣଙ୍କ iPhone ସ୍କ୍ରୀନ୍‌ର ଧାର ନିକଟରେ ବିନ୍ଦୁଗୁଡ଼ିକ ଦୃଶ୍ଯମାନ ହୋଇଥାଏ। ସେଗୁଡ଼ିକ ଗାଡ଼ିର ଗତିକୁ ଅନୁସରଣ କରେ ଏବଂ ମୋଶନ୍‌ ସିକ୍‌ନେସ୍ କମ୍‌ କରିବାରେ ସହାୟତା କରିପାରେ। %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPad ସ୍କ୍ରୀନ୍‌ ଧାର ପାଖରେ ଦୃଶ୍ଯମାନ ହେଉଥିବା ବିନ୍ଦୁଗୁଡ଼ିକ ଗାଡ଼ିର ଗତି ସହିତ ଗତିଶୀଳ ହୋଇଥାଏ ଏବଂ ମୋଶନ୍‌ ସିକ୍‌ନେସ୍ କମ୍ କରିବାରେ ସହାୟତା କରିପାରେ।</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPhone ସ୍କ୍ରୀନ୍‌ ଧାର ପାଖରେ ଦୃଶ୍ଯମାନ ହେଉଥିବା ବିନ୍ଦୁଗୁଡ଼ିକ ଗାଡ଼ିର ଗତି ସହିତ ଗତିଶୀଳ ହୋଇଥାଏ ଏବଂ ମୋଶନ୍‌ ସିକ୍‌ନେସ୍ କମ୍ କରିବାରେ ସହାୟତା କରିପାରେ।</string>
+		<key>Learn more…</key>
+		<string>ଅଧିକ ଜାଣନ୍ତୁ…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>ମୋଶନ୍ ସିକ୍‌ନେସ୍‌ କମ୍‌ କରିବାରେ ସହାୟତା କରିପାରେ</string>
+		<key>Off</key>
+		<string>ଅଫ୍‌</string>
+		<key>On</key>
+		<string>ଅନ୍‌</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>ଗାଡ଼ିର ଗତି ସଙ୍କେତ ଦେଖାନ୍ତୁ</string>
+		<key>Turn off</key>
+		<string>ବନ୍ଦ କରନ୍ତୁ</string>
+		<key>Vehicle Motion Cues</key>
+		<string>ଗାଡ଼ିର ଗତି ସଙ୍କେତ</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>ଗାଡ଼ିର ସ୍ପୀଡ୍ ବଦଳିବା ସମୟରେ, ବିନ୍ଦୁଗୁଡ଼ିକ ଆଗକୁ ଏବଂ ପଛକୁ ଗତି କରିଥାଏ।</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>ଗାଡ଼ି ବୁଲିବା ସମୟରେ, ବିନ୍ଦୁଗୁଡ଼ିକ ଏପାଖରୁ ସେପାଖକୁ ଗତି କରିଥାଏ।</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>ଚାଲୁ ଥିବା ସମୟରେ, ଆପଣ ତା’କୁ ବନ୍ଦ ନ କରିଲା ପର୍ଯ‍୍ୟନ୍ତ ଡଟ୍ ଦେଖାଯିବ। ଗାଡ଼ିର ମୋଶନ୍ ଚିହ୍ନଟ କରାଗଲେ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଡଟ୍ ଦେଖାଯିବା ପାଇଁ ଚୟନ କରନ୍ତୁ।</string>
+	</dict>
+	<key>pa</key>
+	<dict>
+		<key>Continue</key>
+		<string>ਜਾਰੀ ਰੱਖੋ</string>
+		<key>Done</key>
+		<string>ਹੋ ਗਿਆ</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>ਤੁਹਾਡੀ iPad ਸਕਰੀਨ ਦੇ ਕਿਨਾਰਿਆਂ ਦੇ ਨੇੜੇ ਬਿੰਦੀਆਂ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ। ਉਹ ਵਾਹਨ ਦੀ ਗਤੀ ਦਾ ਪਾਲਣ ਕਰਦੀਆਂ ਹਨ ਅਤੇ ਮੋਸ਼ਨ ਸਿੱਕਨੈੱਸ ਨੂੰ ਘਟਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦੀਆਂ ਹਨ। %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>ਤੁਹਾਡੇ iPhone ਸਕਰੀਨ ਦੇ ਕਿਨਾਰਿਆਂ ਦੇ ਨੇੜੇ ਬਿੰਦੀਆਂ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ। ਉਹ ਵਾਹਨ ਦੀ ਗਤੀ ਦਾ ਪਾਲਣ ਕਰਦੀਆਂ ਹਨ ਅਤੇ ਮੋਸ਼ਨ ਸਿੱਕਨੈੱਸ ਨੂੰ ਘਟਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦੀਆਂ ਹਨ। %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPad ਸਕਰੀਨ ਦੇ ਕਿਨਾਰਿਆਂ ਦੇ ਨੇੜੇ ਦਿਖਾਈ ਦੇਣ ਵਾਲੀਆਂ ਬਿੰਦੀਆਂ ਵਾਹਨ ਦੀ ਗਤੀ ਦੇ ਨਾਲ-ਨਾਲ ਮੂਵ ਕਰਦੀਆਂ ਹਨ ਅਤੇ ਮੋਸ਼ਨ ਸਿੱਕਨੈੱਸ ਨੂੰ ਘਟਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦੀਆਂ ਹਨ।</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPhone ਸਕਰੀਨ ਦੇ ਕਿਨਾਰਿਆਂ ਦੇ ਨੇੜੇ ਦਿਖਾਈ ਦੇਣ ਵਾਲੀਆਂ ਬਿੰਦੀਆਂ ਵਾਹਨ ਦੀ ਗਤੀ ਦੇ ਨਾਲ-ਨਾਲ ਮੂਵ ਕਰਦੀਆਂ ਹਨ ਅਤੇ ਮੋਸ਼ਨ ਸਿੱਕਨੈੱਸ ਨੂੰ ਘਟਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦੀਆਂ ਹਨ।</string>
+		<key>Learn more…</key>
+		<string>ਹੋਰ ਜਾਣੋ…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>ਮੋਸ਼ਨ ਸਿੱਕਨੈੱਸ ਨੂੰ ਘਟਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦਾ ਹੈ</string>
+		<key>Off</key>
+		<string>ਬੰਦ</string>
+		<key>On</key>
+		<string>ਚਾਲੂ</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>ਵਾਹਨ ਮੋਸ਼ਨ ਸੰਕੇਤ ਦਿਖਾਓ</string>
+		<key>Turn off</key>
+		<string>ਬੰਦ ਕਰੋ</string>
+		<key>Vehicle Motion Cues</key>
+		<string>ਵਾਹਨ ਮੋਸ਼ਨ ਸੰਕੇਤ</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>ਜਦੋਂ ਵਾਹਨ ਸਪੀਡ ਬਦਲਦਾ ਹੈ, ਬਿੰਦੀਆਂ ਅੱਗੇ ਅਤੇ ਪਿੱਛੇ ਵੱਲ ਵਧਦੀਆਂ ਹਨ।</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>ਜਦੋਂ ਵਾਹਨ ਮੁੜਦਾ ਹੈ, ਬਿੰਦੀਆਂ ਇੱਕ ਦੂਜੇ ਤੋਂ ਦੂਜੇ ਪਾਸੇ ਜਾਂਦੀਆਂ ਹਨ।</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>ਚਾਲੂ ਕੀਤੇ ਜਾਣ ’ਤੇ ਬਿੰਦੂ ਉਦੋਂ ਤੱਕ ਡਿਸਪਲੇ ਹੋਣਗੇ ਜਦੋਂ ਤੱਕ ਕਿ ਤੁਸੀਂ ਉਨ੍ਹਾਂ ਨੂੰ ਬੰਦ ਨਹੀਂ ਕਰ ਦਿੰਦੇ। ਵਾਹਨ ਦੇ ਮੋਸ਼ਨ ਵਿੱਚ ਹੋਣ ਦਾ ਪਤਾ ਲੱਗਣ ’ਤੇ ਬਿੰਦੂ ਦਿਖਾਉਣ ਲਈ “ਆਟੋਮੈਟਿਕ” ਚੁਣੋ।</string>
+	</dict>
+	<key>pl</key>
+	<dict>
+		<key>Continue</key>
+		<string>Dalej</string>
+		<key>Done</key>
+		<string>Gotowe</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Przy krawędziach ekranu iPada wyświetlane są kropki, które poruszają się zgodnie z ruchami pojazdu, co może ograniczać objawy choroby lokomocyjnej. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Przy krawędziach ekranu iPhone’a wyświetlane są kropki, które poruszają się zgodnie z ruchami pojazdu, co może ograniczać objawy choroby lokomocyjnej. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Kropki wyświetlane przy krawędziach ekranu iPada poruszają się zgodnie z ruchami pojazdu, co może ograniczać objawy choroby lokomocyjnej.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Kropki wyświetlane przy krawędziach ekranu iPhone’a poruszają się zgodnie z ruchami pojazdu, co może ograniczać objawy choroby lokomocyjnej.</string>
+		<key>Learn more…</key>
+		<string>Więcej informacji…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Pomoc w chorobie lokomocyjnej</string>
+		<key>Off</key>
+		<string>Wył.</string>
+		<key>On</key>
+		<string>Wł.</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Wizualizacja ruchu pojazdu</string>
+		<key>Turn off</key>
+		<string>Wyłącz</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Wizualizacja ruchu pojazdu</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Gdy pojazd zmienia prędkość, kropki poruszają się do przodu i do tyłu.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Gdy pojazd skręca, kropki poruszają się w bok.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Opcja Wł. wyświetla kropki wizualizacji ruchu pojazdu, dopóki ich nie wyłączysz. Opcja Automatycznie wyświetla kropki, gdy urządzenie wykrywa ruch pojazdu.</string>
+	</dict>
+	<key>pt_BR</key>
+	<dict>
+		<key>Banner title</key>
+		<string>Indícios de Movimento</string>
+		<key>Continue</key>
+		<string>Continuar</string>
+		<key>Done</key>
+		<string>OK</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Pontos aparecem perto das bordas da tela do iPad. Eles acompanham o movimento do veículo e podem ajudar a reduzir o enjoo. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Pontos aparecem perto das bordas da tela do iPhone. Eles acompanham o movimento do veículo e podem ajudar a reduzir o enjoo. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Pontos que aparecem perto das bordas da tela do iPad se movem conforme o veículo e podem ajudar a reduzir o enjoo provocado pelo movimento.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Pontos que aparecem perto das bordas da tela do iPhone se movem conforme o veículo e podem ajudar a reduzir o enjoo provocado pelo movimento.</string>
+		<key>Learn more…</key>
+		<string>Saiba mais…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Pode Ajudar a Reduzir Enjoo Provocado por Movimento</string>
+		<key>Off</key>
+		<string>Desativados</string>
+		<key>On</key>
+		<string>Ativados</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Mostrar Indícios de Movimento do Veículo</string>
+		<key>Turn off</key>
+		<string>Desativar</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Indícios de Movimento do Veículo</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Quando a velocidade do veículo muda, os pontos se movem para a frente e para trás.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Quando o veículo faz uma curva, os pontos se movem de um lado para o outro.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Se esta opção for ativada, os pontos de Movimento do Veículo aparecerão até que você os desative. Selecione a opção Automático para mostrar os pontos quando o movimento do veículo for detectado.</string>
+	</dict>
+	<key>pt_PT</key>
+	<dict>
+		<key>Continue</key>
+		<string>Continuar</string>
+		<key>Done</key>
+		<string>OK</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Os pontos aparecem perto das bordas do ecrã do iPad e acompanham a deslocação do veículo para ajudar a reduzir o enjoo por movimento. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Os pontos aparecem perto das bordas do ecrã do iPhone e acompanham a deslocação do veículo para ajudar a reduzir o enjoo por movimento. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Os pontos que aparecem perto das bordas do ecrã do iPad acompanham o movimento do veículo e podem ajudar a reduzir o enjoo por movimento.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Os pontos que aparecem perto das bordas do ecrã do iPhone acompanham o movimento do veículo e podem ajudar a reduzir o enjoo por movimento.</string>
+		<key>Learn more…</key>
+		<string>Saiba mais…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Pode ajudar a reduzir o enjoo por movimento</string>
+		<key>Off</key>
+		<string>Desativado</string>
+		<key>On</key>
+		<string>Ativo</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Mostrar indicações de movimento do veículo</string>
+		<key>Turn off</key>
+		<string>Desativar</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Indicações de movimento do veículo</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Quando a velocidade do veículo muda, os pontos movem‑se para a frente e para trás.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Quando o veículo faz uma curva, os pontos movem‑se de um lado para o outro.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Quando esta opção está ativada, os pontos são mostrados até serem desativados. Selecione a opção Automático para mostrar os pontos quando o dispositivo deteta que se encontra num veículo em movimento.</string>
+	</dict>
+	<key>ro</key>
+	<dict>
+		<key>Continue</key>
+		<string>Continuați</string>
+		<key>Done</key>
+		<string>OK</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Pe marginile ecranului iPad‑ului vor apărea niște puncte. Acestea urmăresc deplasarea vehiculului și pot ajuta la ameliorarea răului de mișcare. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Pe marginile ecranului iPhone‑ului vor apărea niște puncte. Acestea urmăresc deplasarea vehiculului și pot ajuta la ameliorarea răului de mișcare. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Punctele care apar în apropierea marginilor ecranului iPad‑ului se mișcă în funcție de deplasarea vehiculului și pot ajuta la ameliorarea răului de mișcare.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Punctele care apar în apropierea marginilor ecranului iPhone‑ului se mișcă în funcție de deplasarea vehiculului și pot ajuta la ameliorarea răului de mișcare.</string>
+		<key>Learn more…</key>
+		<string>Aflați mai multe…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Pot ajuta la ameliorarea răului de mișcare</string>
+		<key>Off</key>
+		<string>Nu</string>
+		<key>On</key>
+		<string>Da</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Afișați repere de mișcare în vehicul</string>
+		<key>Turn off</key>
+		<dict>
+			<key>NSStringDeviceSpecificRuleType</key>
+			<dict>
+				<key>mac</key>
+				<string>Dezactivează</string>
+				<key>other</key>
+				<string>Dezactivați</string>
+			</dict>
+		</dict>
+		<key>Vehicle Motion Cues</key>
+		<string>Repere de mișcare în vehicul</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Când vehiculul își schimbă viteza, punctele se mișcă înainte și înapoi.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Când vehiculul virează, punctele se mișcă în lateral.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Când opțiunea este activată, punctele vor fi afișate până când le dezactivați. Selectați opțiunea Automat pentru a afișa punctele când se detectează mișcarea vehiculului.</string>
+	</dict>
+	<key>ru</key>
+	<dict>
+		<key>Continue</key>
+		<string>Продолжить</string>
+		<key>Done</key>
+		<string>Готово</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Точки отображаются у краев экрана iPad. Они согласуются с движением транспортного средства и могут помочь предотвратить укачивание. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Точки отображаются у краев экрана iPhone. Они согласуются с движением транспортного средства и могут помочь предотвратить укачивание. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>У краев экрана iPad отображаются точки, которые перемещаются вместе с движением транспортного средства и помогают предотвратить укачивание.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>У краев экрана iPhone отображаются точки, которые перемещаются вместе с движением транспортного средства и помогают предотвратить укачивание.</string>
+		<key>Learn more…</key>
+		<string>Подробнее…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Помощь в предотвращении укачивания</string>
+		<key>Off</key>
+		<string>Выкл.</string>
+		<key>On</key>
+		<string>Вкл.</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Отображение меток движения транспортного средства</string>
+		<key>Turn off</key>
+		<string>Выключить</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Метки движения транспортного средства</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Когда скорость транспортного средства меняется, точки движутся вперед и назад.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>При повороте транспортного средства точки движутся из стороны в сторону.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Если этот параметр включен, точки будут отображаться, пока Вы не выключите их. Чтобы точки появлялись, когда устройство обнаруживает движение в транспортном средстве, выберите вариант «Автоматически».</string>
+	</dict>
+	<key>sk</key>
+	<dict>
+		<key>Continue</key>
+		<string>Pokračovať</string>
+		<key>Done</key>
+		<string>Hotovo</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Na okrajoch obrazovky iPadu sa zobrazia bodky, ktoré kopírujú pohyby vozidla a pomáhajú zmierňovať kinetózu. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Na okrajoch obrazovky iPhonu sa zobrazia bodky, ktoré kopírujú pohyby vozidla a pomáhajú zmierňovať kinetózu. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Na okrajoch obrazovky iPadu sa zobrazujú bodky, ktoré kopírujú pohyby vozidla a pomáhajú zmierňovať kinetózu.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Na okrajoch obrazovky iPhonu sa zobrazujú bodky, ktoré kopírujú pohyby vozidla a pomáhajú zmierňovať kinetózu.</string>
+		<key>Learn more…</key>
+		<string>Viac informácií…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Zmierňovanie kinetózy</string>
+		<key>Off</key>
+		<string>Vypnuté</string>
+		<key>On</key>
+		<string>Zapnuté</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Zobraziť pohybové pomôcky pre jazdu vozidlom</string>
+		<key>Turn off</key>
+		<string>Vypnúť</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Pohybové pomôcky pre jazdu vozidlom</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Pri zmene rýchlosti vozidla sa bodky pohybujú dopredu a dozadu.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Pri zatáčaní sa bodky pohybujú do strán.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Možnosť Zapnuté bude bodky zobrazovať dovtedy, kým ich nevypnete. Možnosť Automaticky ich zobrazí, keď bude detegovaný pohyb vozidla.</string>
+	</dict>
+	<key>sl</key>
+	<dict>
+		<key>Continue</key>
+		<string>Nadaljuj</string>
+		<key>Done</key>
+		<string>Dokončano</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Pike se prikažejo ob robovih zaslona iPada. Sledijo premikanju vozila in so lahko v pomoč pri zmanjševanju potovalne slabosti. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Pike se prikažejo ob robovih zaslona iPhona. Sledijo premikanju vozila in so lahko v pomoč pri zmanjševanju potovalne slabosti. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Pike, prikazane ob robovih zaslona iPada, sledijo premikanju vozila in so lahko v pomoč pri zmanjševanju potovalne slabosti.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Pike, prikazane ob robovih zaslona iPhona, sledijo premikanju vozila in so lahko v pomoč pri zmanjševanju potovalne slabosti.</string>
+		<key>Learn more…</key>
+		<string>Več o tem …</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Pomoč pri zmanjševanju potovalne slabosti</string>
+		<key>Off</key>
+		<string>Izklopljeno</string>
+		<key>On</key>
+		<string>Vklopljeno</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Prikaz znakov premikanja vozila</string>
+		<key>Turn off</key>
+		<string>Izklopi</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Znaki premikanja vozila</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Med spreminjanjem hitrosti vozila se pike premikajo naprej in nazaj.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Pri obračanju vozila se pike premikajo levo in desno.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Vklopljene pike se bodo prikazovale, dokler jih ne izklopite. Za prikazovanje pik ob zaznanem premikanju vozila izberite Samodejno.</string>
+	</dict>
+	<key>sv</key>
+	<dict>
+		<key>Continue</key>
+		<string>Fortsätt</string>
+		<key>Done</key>
+		<string>Klar</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Prickar visas nära iPad-skärmens kanter. Prickarna följer fordonets rörelse och kan bidra till att minska åksjuka. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Prickar visas nära iPhone-skärmens kanter. Prickarna följer fordonets rörelse och kan bidra till att minska åksjuka. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Punkter som visas nära kanterna på iPad-skärmen rör sig tillsammans med fordonet och kan bidra till att minska åksjuka.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Punkter som visas nära kanterna på iPhone-skärmen rör sig tillsammans med fordonet och kan bidra till att minska åksjuka.</string>
+		<key>Learn more…</key>
+		<string>Läs mer…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Kan bidra till att minska åksjuka</string>
+		<key>Off</key>
+		<string>Av</string>
+		<key>On</key>
+		<string>På</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Visa rörelsesignaler för fordon</string>
+		<key>Turn off</key>
+		<string>Stäng av</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Rörelsesignaler för fordon</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>När fordonets hastighet ändras rör sig prickarna framåt och bakåt.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>När fordonet svänger rör sig prickarna i sidled.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>När de är påslagna visas punkterna tills du stänger av dem. Välj Automatiskt om du vill visa punkterna när fordonsrörelse upptäcks.</string>
+	</dict>
+	<key>ta</key>
+	<dict>
+		<key>Continue</key>
+		<string>தொடர்க</string>
+		<key>Done</key>
+		<string>முடிந்தது</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>“புள்ளிகள்” உங்கள் iPad திரை விளிம்புகளின் அருகில் தோன்றும். அவை வாகன அசைவைக் கண்காணிப்பதால் பயணப்பிணி குறைய உதவலாம். %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>“புள்ளிகள்” உங்கள் iPhone திரை விளிம்புகளின் அருகில் தோன்றும். அவை வாகன அசைவைக் கண்காணிப்பதால் பயணப்பிணி குறைய உதவலாம். %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPad திரை விளிம்புகள் அருகில் தோன்றும் புள்ளிகள் வாகனம் நகரும்போது அசையும், மேலும் அவை பயணப் பிணியைக் குறைக்க உதவலாம்.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPhone திரை விளிம்புகள் அருகில் தோன்றும் புள்ளிகள் வாகனம் நகரும்போது அசையும், மேலும் அவை பயணப் பிணியைக் குறைக்க உதவலாம்.</string>
+		<key>Learn more…</key>
+		<string>மேலும் அறிக…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>பயணப் பிணியைக் குறைக்க உதவலாம்</string>
+		<key>Off</key>
+		<string>ஆஃப்</string>
+		<key>On</key>
+		<string>ஆன்</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>வாகன நகர்வுக் குறிப்புகளைக் காட்டு</string>
+		<key>Turn off</key>
+		<string>ஆஃப் செய்</string>
+		<key>Vehicle Motion Cues</key>
+		<string>வாகன நகர்வுக் குறிப்புகள்</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>வாகனத்தின் வேகம் மாறும்போது, புள்ளிகள் முன்னும் பின்னும் நகரும்.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>வாகனம் திரும்பும்போது, புள்ளிகள் ஒரு பக்கத்தில் இருந்து மறுபக்கத்திற்கு நகரும்.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>ஆன் செய்யப்பட்ட பிறகு, நீங்கள் ஆஃப் செய்யும் வரை வாகன நகர்வுப் புள்ளிகள் காட்டப்படும். வாகன நகர்வு கண்டறியப்பட்டதும் புள்ளிகள் காட்டப்பட “தானியங்கு” என்பதைத் தேர்ந்தெடுக்கவும்.</string>
+	</dict>
+	<key>te</key>
+	<dict>
+		<key>Continue</key>
+		<string>కొనసాగించండి</string>
+		<key>Done</key>
+		<string>పూర్తి</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>మీ iPad స్క్రీన్ అంచుల దగ్గర డాట్స్ కనిపిస్తాయి. అవి వాహనం కదలికను అనుసరిస్తాయి మరియు మోషన్ సిక్‌నెస్‌ను తగ్గించడంలో సహాయపడవచ్చు. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>మీ iPhone స్క్రీన్ అంచుల దగ్గర డాట్స్ కనిపిస్తాయి. అవి వాహనం కదలికను అనుసరిస్తాయి మరియు మోషన్ సిక్‌నెస్‌ను తగ్గించడంలో సహాయపడవచ్చు. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPad స్క్రీన్ అంచుల దగ్గర కనిపించే డాట్స్ వాహనంతో పాటు కదులుతాయి మరియు మోషన్ సిక్‌నెస్‌ను తగ్గించడంలో సహాయపడవచ్చు.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPhone స్క్రీన్ అంచుల దగ్గర కనిపించే డాట్స్ వాహనంతో పాటు కదులుతాయి మరియు మోషన్ సిక్‌నెస్‌ను తగ్గించడంలో సహాయపడవచ్చు.</string>
+		<key>Learn more…</key>
+		<string>మరింత తెలుసుకోండి…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>మోషన్ సిక్‌నెస్‌ను తగ్గించడంలో సహాయపడవచ్చు</string>
+		<key>Off</key>
+		<string>ఆఫ్</string>
+		<key>On</key>
+		<string>ఆన్</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>వాహన చలన సూచనలను చూపండి</string>
+		<key>Turn off</key>
+		<string>ఆఫ్ చేయండి</string>
+		<key>Vehicle Motion Cues</key>
+		<string>వాహన చలన సూచనలు</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>వాహనం వేగాన్ని మార్చినప్పుడు, డాట్స్ ముందుకు వెనుకకు కదులుతాయి.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>వాహనం తిరిగినప్పుడు, డాట్స్ ఒక పక్క నుండి మరో పక్కకు కదులుతాయి.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>ఆన్‌లో చేసినప్పుడు, మీకు వాహనం కదలిక డాట్స్ కనిపిస్తాయి, వాటిని మీరు ఆఫ్ చేసేంత వరకు కనిపిస్తూనే ఉంటాయి. వాహనం కదలిక గుర్తించబడినప్పుడు డాట్స్‌ను చూపించడానికి ఆటోమేటిక్‌ను ఎంచుకోండి.</string>
+	</dict>
+	<key>th</key>
+	<dict>
+		<key>Continue</key>
+		<string>ดำเนินการต่อ</string>
+		<key>Done</key>
+		<string>เสร็จสิ้น</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>จุดจะแสดงใกล้กับขอบของหน้าจอ iPad ของคุณ จุดจะติดตามการเคลื่อนที่ของยานพาหนะและอาจช่วยลดอาการเมาจากการเคลื่อนไหวได้ %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>จุดจะแสดงใกล้กับขอบของหน้าจอ iPhone ของคุณ จุดจะติดตามการเคลื่อนที่ของยานพาหนะและอาจช่วยลดอาการเมาจากการเคลื่อนไหวได้ %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>จุดที่แสดงอยู่ใกล้กับขอบของหน้าจอ iPad จะเคลื่อนที่ไปพร้อมกับการเคลื่อนไหวของยานพาหนะและอาจช่วยลดอาการเมาจากการเคลื่อนไหวได้</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>จุดที่แสดงอยู่ใกล้กับขอบของหน้าจอ iPhone จะเคลื่อนที่ไปพร้อมกับการเคลื่อนไหวของยานพาหนะและอาจช่วยลดอาการเมาจากการเคลื่อนไหวได้</string>
+		<key>Learn more…</key>
+		<string>เรียนรู้เพิ่มเติม…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>อาจช่วยลดอาการเมาจากการเคลื่อนไหว</string>
+		<key>Off</key>
+		<string>ปิด</string>
+		<key>On</key>
+		<string>เปิด</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>แสดงจุดนำสายตาเมื่ออยู่บนรถ</string>
+		<key>Turn off</key>
+		<string>ปิดใช้</string>
+		<key>Vehicle Motion Cues</key>
+		<string>จุดนำสายตาเมื่ออยู่บนรถ</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>เมื่อยานพาหนะเปลี่ยนความเร็ว จุดจะเคลื่อนที่ไปข้างหน้าและไปข้างหลัง</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>เมื่อยานพาหนะเลี้ยว จุดจะเคลื่อนที่ไปทางด้านข้าง</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>เมื่อเปิดการทำงานนี้ จุดจะแสดงจนกว่าคุณจะปิดใช้ เลือกอัตโนมัติเพื่อแสดงจุดเมื่อตรวจพบว่ายานพาหนะเคลื่อนที่</string>
+	</dict>
+	<key>tr</key>
+	<dict>
+		<key>Continue</key>
+		<string>Sürdür</string>
+		<key>Done</key>
+		<string>Bitti</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>iPad ekranınızın kenarlarında noktalar görünür. Bunlar, taşıtın hareketini takip eder ve hareketten kaynaklanan mide bulantısını azaltmaya yardımcı olabilir. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>iPhone ekranınızın kenarlarında noktalar görünür. Bunlar, taşıtın hareketini takip eder ve hareketten kaynaklanan mide bulantısını azaltmaya yardımcı olabilir. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPad ekranının kenarlarında görünen noktalar taşıt hareketi ile hareket eder ve hareketten kaynaklanan mide bulantısını azaltmaya yardımcı olabilir.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>iPhone ekranının kenarlarında görünen noktalar taşıt hareketi ile hareket eder ve hareketten kaynaklanan mide bulantısını azaltmaya yardımcı olabilir.</string>
+		<key>Learn more…</key>
+		<string>Daha fazla bilgi…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Hareketten Kaynaklanan Mide Bulantısını Azaltmaya Yardımcı Olabilir</string>
+		<key>Off</key>
+		<string>Kapalı</string>
+		<key>On</key>
+		<string>Açık</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Taşıt Hareketi Belirtilerini Göster</string>
+		<key>Turn off</key>
+		<string>Kapat</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Taşıt Hareketi Belirtileri</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Taşıtın hızı değiştiğinde noktalar öne veya arkaya hareket eder.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Taşıt döndüğünde noktalar bir yandan diğer yana hareket eder.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Bu seçenek açıkken noktalar, siz onları kapatıncaya dek görüntülenir. Taşıt hareketi algılandığında noktaları göstermek için Otomatik’i seçin.</string>
+	</dict>
+	<key>uk</key>
+	<dict>
+		<key>Continue</key>
+		<string>Продовжити</string>
+		<key>Done</key>
+		<string>Готово</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Крапки зʼявлятимуться по краях екрана iPad. Вони повторюють рухи транспорту й можуть зменшувати відчуття нудоти під час поїздок. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Крапки зʼявлятимуться по краях екрана iPhone. Вони повторюють рухи транспорту й можуть зменшувати відчуття нудоти під час поїздок. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Крапки, що зʼявляються по краях екрана iPad, повторюють рухи транспорту й можуть зменшувати відчуття нудоти під час поїздок.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Крапки, що зʼявляються по краях екрана iPhone, повторюють рухи транспорту й можуть зменшувати відчуття нудоти під час поїздок.</string>
+		<key>Learn more…</key>
+		<string>Докладніше…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Запобігання нудоті під час поїздок</string>
+		<key>Off</key>
+		<string>Вимкнено</string>
+		<key>On</key>
+		<string>Увімкнено</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Показувати індикатори руху в транспорті</string>
+		<key>Turn off</key>
+		<string>Вимкнути</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Індикатори руху в транспорті</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Коли транспортний засіб збільшує чи зменшує швидкість, крапки переміщаються вперед чи назад.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Під час поворотів крапки рухаються з боку в бік.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Якщо вибрано варіант «Увімкнено», крапки показуватимуться, доки ви їх не вимкнете. Виберіть варіант «Автоматично», щоб крапки зʼявлялися тільки під час руху.</string>
+	</dict>
+	<key>ur</key>
+	<dict>
+		<key>Continue</key>
+		<string>جاری رکھیں</string>
+		<key>Done</key>
+		<string>ہو گیا</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>نقطے آپ کی ‏iPad اسکرین کے کناروں کے پاس دکھائی دیتے ہیں۔ وہ گاڑی کی حرکت کے مطابق حرکت کرتے ہیں اور موشن سکنس کم کرنے میں مدد کر سکتے ہیں۔ ‏%@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>نقطے آپ کی ‏iPhone اسکرین کے کناروں کے پاس دکھائی دیتے ہیں۔ وہ گاڑی کی حرکت کے مطابق حرکت کرتے ہیں اور موشن سکنس کم کرنے میں مدد کر سکتے ہیں۔ ‏%@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>‏iPad کی اسکرین کے کناروں پر نظر آنے والے نقطے گاڑی کی حرکت کے ساتھ حرکت کرتے ہیں اور اس سے موشن سکنس کم کرنے میں مدد مل سکتی ہے۔</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>‏iPhone کی اسکرین کے کناروں پر نظر آنے والے نقطے گاڑی کی حرکت کے ساتھ حرکت کرتے ہیں اور اس سے موشن سکنس کم کرنے میں مدد مل سکتی ہے۔</string>
+		<key>Learn more…</key>
+		<string>مزید جانیں…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>موشن سکنس کم کرنے میں مدد مل سکتی ہے</string>
+		<key>Off</key>
+		<string>بند</string>
+		<key>On</key>
+		<string>چالو</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>گاڑی کی حرکت کے اشارات دکھائیں</string>
+		<key>Turn off</key>
+		<string>بند کریں</string>
+		<key>Vehicle Motion Cues</key>
+		<string>گاڑی کی حرکت کے اشارات</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>جب گاڑی کی رفتار تبدیل ہوتی ہے تو نقطے آگے اور پیچھے کی طرف حرکت کرتے ہیں۔</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>گاڑی کے مڑنے پر نقطے دائیں بائیں حرکت کرتے ہیں۔</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>چالو ہونے پر، نقطے اس وقت تک ڈسپلے ہوں گے جب تک آپ انہیں بند نہ کر دیں۔ گاڑی کی حرکت کی شناخت ہونے پر ڈاٹ دکھانے کے لیے آٹومیٹک کو منتخب کریں۔</string>
+	</dict>
+	<key>vi</key>
+	<dict>
+		<key>Continue</key>
+		<string>Tiếp tục</string>
+		<key>Done</key>
+		<string>Xong</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Các dấu chấm xuất hiện gần các cạnh của màn hình iPad. Chúng đi theo chuyển động của xe và có thể giúp giảm say xe. %@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>Các dấu chấm xuất hiện gần các cạnh của màn hình iPhone. Chúng đi theo chuyển động của xe và có thể giúp giảm say xe. %@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Các dấu chấm xuất hiện gần các cạnh của màn hình iPad sẽ di chuyển theo chuyển động của xe và có thể giúp giảm say xe.</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>Các dấu chấm xuất hiện gần các cạnh của màn hình iPhone sẽ di chuyển theo chuyển động của xe và có thể giúp giảm say xe.</string>
+		<key>Learn more…</key>
+		<string>Tìm hiểu thêm…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>Có thể giúp giảm say xe</string>
+		<key>Off</key>
+		<string>Tắt</string>
+		<key>On</key>
+		<string>Bật</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>Hiển thị Chỉ báo chuyển động của xe</string>
+		<key>Turn off</key>
+		<string>Tắt</string>
+		<key>Vehicle Motion Cues</key>
+		<string>Chỉ báo chuyển động của xe</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>Khi tốc độ của xe thay đổi, các dấu chấm di chuyển về phía trước và phía sau.</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>Khi xe chuyển hướng, các dấu chấm di chuyển từ bên này sang bên kia.</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>Khi được bật, các dấu chấm sẽ hiển thị đến khi bạn tắt. Chọn Tự động để hiển thị các dấu chấm khi phát hiện thấy chuyển động của xe.</string>
+	</dict>
+	<key>zh_CN</key>
+	<dict>
+		<key>Continue</key>
+		<string>继续</string>
+		<key>Done</key>
+		<string>完成</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>圆点会在iPad屏幕边缘附近显示。这些圆点跟随车辆一起移动，可能有助于缓解晕动症。%@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>圆点会在iPhone屏幕边缘附近显示。这些圆点跟随车辆一起移动，可能有助于缓解晕动症。%@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>在iPad屏幕边缘附近显示的圆点会随车辆运动移动，可能有助于缓解晕动症。</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>在iPhone屏幕边缘附近显示的圆点会随车辆运动移动，可能有助于缓解晕动症。</string>
+		<key>Learn more…</key>
+		<string>进一步了解…</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>可能有助于缓解晕动症</string>
+		<key>Off</key>
+		<string>关闭</string>
+		<key>On</key>
+		<string>打开</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>显示车辆运动提示</string>
+		<key>Turn off</key>
+		<string>关闭</string>
+		<key>Vehicle Motion Cues</key>
+		<string>车辆运动提示</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>车速变化时，圆点会前后移动。</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>车辆转弯时，圆点会左右移动。</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>打开时将显示圆点，直至你将其关闭。选择“自动”以在检测到车辆运动时显示圆点。</string>
+	</dict>
+	<key>zh_HK</key>
+	<dict>
+		<key>Continue</key>
+		<string>繼續</string>
+		<key>Done</key>
+		<string>完成</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>系統會在iPad螢幕邊緣顯示圓點。圓點會跟隨車輛行駛移動，並可能有助於舒緩暈車浪。%@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>系統會在iPhone螢幕邊緣顯示圓點。圓點會跟隨車輛行駛移動，並可能有助於舒緩暈車浪。%@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>圓點出現在iPad螢幕邊緣附近，隨着車輛開動而移動，有助舒緩暈車浪。</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>圓點出現在iPhone螢幕邊緣附近，隨着車輛開動而移動，有助舒緩暈車浪。</string>
+		<key>Learn more…</key>
+		<string>進一步了解⋯</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>可能有助舒緩暈車浪</string>
+		<key>Off</key>
+		<string>關閉</string>
+		<key>On</key>
+		<string>開啟</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>顯示「車輛移動提示」</string>
+		<key>Turn off</key>
+		<string>關閉</string>
+		<key>Vehicle Motion Cues</key>
+		<string>車輛移動提示</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>當車輛速度變化時，圓點會前後移動。</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>當車輛轉彎時，圓點會左右移動。</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>「開啟」時，圓點將會顯示，直到你「關閉」此功能為止。選擇「自動」以在檢測到車輛移動時顯示圓點。</string>
+	</dict>
+	<key>zh_TW</key>
+	<dict>
+		<key>Continue</key>
+		<string>繼續</string>
+		<key>Done</key>
+		<string>完成</string>
+		<key>Dots appear near the edges of your iPad screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>系統會在iPad螢幕邊緣顯示圓點。這些圓點會跟著車輛一起移動，可能有助於降低動暈症。%@</string>
+		<key>Dots appear near the edges of your iPhone screen. They follow the movement of the vehicle and may help reduce motion sickness. %@</key>
+		<string>系統會在iPhone螢幕邊緣顯示圓點。這些圓點會跟著車輛一起移動，可能有助於降低動暈症。%@</string>
+		<key>Dots appearing near iPad screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>靠近iPad螢幕邊緣顯示的圓點會跟著車輛一起移動，可能有助於降低動暈症。</string>
+		<key>Dots appearing near iPhone screen edges move with vehicle motion and may help reduce motion sickness.</key>
+		<string>靠近iPhone螢幕邊緣顯示的圓點會跟著車輛一起移動，可能有助於降低動暈症。</string>
+		<key>Learn more…</key>
+		<string>更多內容⋯</string>
+		<key>May Help Reduce Motion Sickness</key>
+		<string>可能有助於降低動暈症</string>
+		<key>Off</key>
+		<string>關閉</string>
+		<key>On</key>
+		<string>開啟</string>
+		<key>Show Vehicle Motion Cues</key>
+		<string>顯示車輛動態提示</string>
+		<key>Turn off</key>
+		<string>關閉</string>
+		<key>Vehicle Motion Cues</key>
+		<string>車輛動態提示</string>
+		<key>When the vehicle changes speed, dots move forward and backward.</key>
+		<string>車輛改變速度時，圓點會前後移動。</string>
+		<key>When the vehicle turns, dots move side to side.</key>
+		<string>在車輛轉彎時，圓點會左右移動。</string>
+		<key>When turned On, the dots will display until you turn them Off. Select Automatic to show the dots when vehicle motion is detected.</key>
+		<string>開啟時會顯示圓點，直到關閉。選取「自動」會在偵測到車輛移動時才顯示圓點。</string>
+	</dict>
+</dict>
+</plist>
